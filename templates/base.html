@@ -3,34 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Smart Plug Control{% endblock %}</title>
+    <title>{% block title %}Power Usage Controller{% endblock %}</title>
+
+    <!-- Styles & libraries -->
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
     <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232196F3'><path d='M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z'/></svg>">
 
+    <!-- New favicon (make sure static/favicon.svg exists) -->
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}">
 </head>
+
 <body>
-    <div class="container">
-        <header>
-            <h1>Smart Plug Control</h1>
-            <nav>
-                <a href="{{ url_for('dashboard') }}">Dashboard</a> |
-                <a href="{{ url_for('history') }}">History</a> |
-                <a href="{{ url_for('manual') }}">User Manual</a>
+    <div class="layout">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <span class="logo-icon">🔌</span>
+                <span class="logo-text">Power Usage<br>Controller</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="{{ url_for('dashboard') }}"
+                   class="sidebar-link {% if active_page == 'dashboard' %}active{% endif %}">
+                    Dashboard
+                </a>
+
+                <a href="{{ url_for('history') }}"
+                   class="sidebar-link {% if active_page == 'history' %}active{% endif %}">
+                    History
+                </a>
+
+                <a href="{{ url_for('manual') }}"
+                   class="sidebar-link {% if active_page == 'manual' %}active{% endif %}">
+                    User Manual
+                </a>
             </nav>
-        </header>
-        
-        <main>
-            {% block content %}{% endblock %}
-        </main>
-        
-        <footer>
-            <p>Smart Plug Control System &copy; 2025</p>
-        </footer>
+        </aside>
+
+        <!-- RIGHT MAIN CONTENT -->
+        <div class="main-area">
+            <main class="main-content">
+                {% block content %}{% endblock %}
+            </main>
+
+            <footer>
+                <p>Power Usage Controller &copy; 2025</p>
+            </footer>
+        </div>
     </div>
-    
+
     {% block scripts %}{% endblock %}
 </body>
 </html>

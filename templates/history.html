@@ -1,55 +1,110 @@
 {% extends "base.html" %}
-
-{% block title %}Energy Usage History{% endblock %}
+{% set active_page = 'history' %}
+{% block title %}History — Power Usage Controller{% endblock %}
 
 {% block content %}
 <div class="dashboard">
-    <div class="stats-container">
-        <div class="stat-card">
-            <div class="stat-title">Select Date</div>
-            <form method="GET" action="{{ url_for('history') }}">
-                <input 
+
+    <!-- Page header -->
+    <div class="page-header-card page-header-history">
+        <div class="page-header-main">
+            <div class="page-header-icon">📅</div>
+            <div>
+                <h1 class="page-header-title">Energy History</h1>
+                <p class="page-header-subtitle">
+                    Select a date to review detailed power, voltage and current trends for your device.
+                </p>
+            </div>
+        </div>
+
+        <form method="GET" action="{{ url_for('history') }}" class="page-header-form">
+            <div class="page-header-form-row">
+                <input
                     id="datepicker"
-                    name="date" 
-                    class="styled-date-picker" 
-                    placeholder="Select a date" 
-                    required 
+                    name="date"
+                    class="styled-date-picker"
+                    placeholder="Select a date"
+                    required
                     value="{{ selected_date or '' }}"
                     readonly
                 >
-                <button type="submit" class="btn-on" style="margin-top: 10px">Show</button>
-            </form>
-        </div>
+                <button type="submit" class="btn-on">Show</button>
+            </div>
+            <p class="page-header-hint">
+                You can view any day where data was recorded.
+            </p>
+        </form>
+    </div>
 
-        {% if selected_date and total_consumption is not none %}
+    {% if selected_date and total_consumption is not none %}
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="stat-title">Date Selected</div>
+            <div class="stat-value" style="font-size: 22px;">{{ selected_date }}</div>
+            <div class="stat-change">Historical data overview</div>
+        </div>
         <div class="stat-card">
             <div class="stat-title">Total Consumption</div>
             <div class="stat-value">{{ "%.4f"|format(total_consumption) }}</div>
             <div class="stat-change">kWh</div>
         </div>
-        {% endif %}
     </div>
+    {% endif %}
 
     {% if selected_date %}
-        <h3>Data for {{ selected_date }}</h3>
-
         {% if times %}
-        <div class="charts-container">
-            <canvas id="powerChart"></canvas>
-            <canvas id="voltageChart"></canvas>
-            <canvas id="currentChart"></canvas>
+        <div class="charts-section">
+            <div class="charts-section-header">
+                <h2>Historical Charts</h2>
+                <p>Review how power, voltage and current changed throughout {{ selected_date }}.</p>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-card-header">
+                        <div class="chart-title">
+                            <span class="chart-icon chart-icon-power">⚡</span>
+                            <span>Power</span>
+                        </div>
+                        <span class="chart-unit">Watts</span>
+                    </div>
+                    <canvas id="powerChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-card-header">
+                        <div class="chart-title">
+                            <span class="chart-icon chart-icon-voltage">🔌</span>
+                            <span>Voltage</span>
+                        </div>
+                        <span class="chart-unit">Volts</span>
+                    </div>
+                    <canvas id="voltageChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-card-header">
+                        <div class="chart-title">
+                            <span class="chart-icon chart-icon-current">🌊</span>
+                            <span>Current</span>
+                        </div>
+                        <span class="chart-unit">Amps</span>
+                    </div>
+                    <canvas id="currentChart"></canvas>
+                </div>
+            </div>
         </div>
         {% else %}
-            <div class="no-data">No data found for this date.</div>
+        <div class="no-data">No data found for this date.</div>
         {% endif %}
     {% endif %}
 </div>
 {% endblock %}
 
 {% block scripts %}
-
+<!-- 1) Date picker script (pure JS, no Jinja) -->
 <script>
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     flatpickr("#datepicker", {
         dateFormat: "Y-m-d",
         maxDate: "today",
@@ -61,77 +116,121 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 </script>
+
+<!-- 2) Charts script – only included when we actually have data -->
 {% if selected_date and times %}
 <script>
-const labels = {{ times | tojson }};
-const powers = {{ powers | tojson }};
-const volts = {{ volts | tojson }};
-const currents = {{ currents | tojson }};
+document.addEventListener('DOMContentLoaded', function () {
+    const labels   = JSON.parse('{{ times    | tojson | safe }}');
+    const powers   = JSON.parse('{{ powers   | tojson | safe }}');
+    const volts    = JSON.parse('{{ volts    | tojson | safe }}');
+    const currents = JSON.parse('{{ currents | tojson | safe }}');
 
-const chartOptions = {
-    responsive: true,
-    maintainAspectRatio: true,
-    aspectRatio: 2,
-    scales: {
-        y: { beginAtZero: true },
-        x: { title: { display: true, text: 'Time' } }
-    },
-    plugins: {
-        legend: { display: true, position: 'top' },
-        tooltip: { mode: 'index', intersect: false }
-    },
-    interaction: { mode: 'nearest', intersect: false }
-};
+    const baseChartOptions = {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: {
+            mode: 'index',
+            intersect: false
+        },
+        plugins: {
+            legend: {
+                display: false
+            },
+            tooltip: {
+                backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                titleColor: '#e5e7eb',
+                bodyColor: '#f9fafb',
+                borderColor: 'rgba(148, 163, 184, 0.4)',
+                borderWidth: 1,
+                padding: 8,
+                cornerRadius: 8,
+                displayColors: false
+            }
+        },
+        scales: {
+            x: {
+                ticks: {
+                    color: '#6b7280',
+                    maxRotation: 45,
+                    minRotation: 45,
+                    autoSkip: true,
+                    maxTicksLimit: 10,
+                    font: { size: 11 }
+                },
+                grid: {
+                    display: false
+                },
+                border: {
+                    color: '#e5e7eb'
+                }
+            },
+            y: {
+                beginAtZero: true,
+                ticks: {
+                    color: '#6b7280',
+                    font: { size: 11 }
+                },
+                grid: {
+                    color: 'rgba(209, 213, 219, 0.6)',
+                    drawBorder: false
+                },
+                border: {
+                    color: '#e5e7eb'
+                }
+            }
+        },
+        layout: {
+            padding: {
+                top: 6,
+                right: 10,
+                bottom: 4,
+                left: 0
+            }
+        }
+    };
 
-new Chart(document.getElementById('powerChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: labels,
-        datasets: [{
-            label: 'Power (W)',
-            data: powers,
-            borderColor: 'rgba(75, 192, 192, 1)',
-            backgroundColor: 'rgba(75, 192, 192, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
-    },
-    options: chartOptions
-});
+    function createHistoryChart(ctx, data, lineColor, fillColor) {
+        return new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    data: data,
+                    borderColor: lineColor,
+                    backgroundColor: fillColor,
+                    borderWidth: 2,
+                    tension: 0.35,
+                    pointRadius: 3,
+                    pointHoverRadius: 5,
+                    pointHitRadius: 8,
+                    fill: true
+                }]
+            },
+            options: baseChartOptions
+        });
+    }
 
-new Chart(document.getElementById('voltageChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: labels,
-        datasets: [{
-            label: 'Voltage (V)',
-            data: volts,
-            borderColor: 'rgba(54, 162, 235, 1)',
-            backgroundColor: 'rgba(54, 162, 235, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
-    },
-    options: chartOptions
-});
+    createHistoryChart(
+        document.getElementById('powerChart').getContext('2d'),
+        powers,
+        'rgba(75, 192, 192, 1)',
+        'rgba(75, 192, 192, 0.18)'
+    );
 
-new Chart(document.getElementById('currentChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: labels,
-        datasets: [{
-            label: 'Current (A)',
-            data: currents,
-            borderColor: 'rgba(255, 99, 132, 1)',
-            backgroundColor: 'rgba(255, 99, 132, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
-    },
-    options: chartOptions
+    createHistoryChart(
+        document.getElementById('voltageChart').getContext('2d'),
+        volts,
+        'rgba(54, 162, 235, 1)',
+        'rgba(54, 162, 235, 0.18)'
+    );
+
+    createHistoryChart(
+        document.getElementById('currentChart').getContext('2d'),
+        currents,
+        'rgba(255, 99, 132, 1)',
+        'rgba(255, 99, 132, 0.18)'
+    );
 });
 </script>
 {% endif %}

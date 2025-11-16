@@ -1,92 +1,90 @@
-from flask import Flask, render_template, jsonify, request, redirect, url_for
+from flask import Flask, render_template, jsonify, request
 from datetime import datetime, timedelta
 import json
 import os
 import atexit
 import subprocess
 from tuya_control import TuyaDevice
-
 from config import DATA_FILES
 
 app = Flask(__name__)
 device = TuyaDevice()
 
-TUYA_MONITOR_DIR = os.path.join(os.path.dirname(__file__), 'tuyapi-node')
-TUYA_MONITOR_SCRIPT = 'tuya-monitor.js'
-
-node_process = subprocess.Popen(
-    ['node', TUYA_MONITOR_SCRIPT],
-    cwd=TUYA_MONITOR_DIR,          # set working directory so 'node' runs in tuyapi-node folder
-    stdout=subprocess.PIPE,        # optional: capture stdout
-    stderr=subprocess.PIPE         # optional: capture stderr
-)
-import threading
-
-def print_node_output(stream, prefix=''):
-    for line in iter(stream.readline, b''):
-        print(prefix + line.decode('utf-8').rstrip())
-
-threading.Thread(target=print_node_output, args=(node_process.stdout, '[NODE stdout] '), daemon=True).start()
-threading.Thread(target=print_node_output, args=(node_process.stderr, '[NODE stderr] '), daemon=True).start()
 # Initialize data files if they don't exist
 if not os.path.exists('data'):
     os.makedirs('data')
 
-if not os.path.exists(DATA_FILES['energy_logs']):
-    with open(DATA_FILES['energy_logs'], 'w') as f:
-        json.dump([], f)
-
-if not os.path.exists(DATA_FILES['device_status']):
-    with open(DATA_FILES['device_status'], 'w') as f:
-        json.dump({'status': 'unknown'}, f)
+for file_path in DATA_FILES.values():
+    if not os.path.exists(file_path):
+        if 'energy_logs' in file_path:
+            with open(file_path, 'w') as f:
+                json.dump([], f)
+        else:
+            with open(file_path, 'w') as f:
+                json.dump({'status': 'unknown'}, f)
 
 # Replace log_energy_data() with:
 def log_energy_data():
     """Log data exactly every 5 minutes"""
-    data = device.get_status()
-    if not data.get('connected'):
-        return
+    try:
+        data = device.get_status()
+        if not data.get('connected'):
+            return
 
-    with open(DATA_FILES['energy_logs'], 'r+') as f:
-        logs = json.load(f)
-        last_log = logs[-1] if logs else None
-        
-        # Log if first entry or 5 minutes have passed
-        should_log = True  # Default for first entry
-        if last_log:
-            last_time = datetime.strptime(last_log['timestamp'], '%Y-%m-%d %H:%M:%S')
-            should_log = (datetime.now() - last_time).total_seconds() >= 120
+        with open(DATA_FILES['energy_logs'], 'r+') as f:
+            logs = json.load(f)
+            last_log = logs[-1] if logs else None
+            
+            # Log if first entry or 5 minutes have passed
+            should_log = True  # Default for first entry
+            if last_log:
+                last_time = datetime.strptime(last_log['timestamp'], '%Y-%m-%d %H:%M:%S')
+                should_log = (datetime.now() - last_time).total_seconds() >= 300  # 5 minutes
 
-        if should_log:
-            logs.append({
-                'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
-                'power': round(data['power'], 2),
-                'voltage': round(data['voltage'], 1),
-                'current': round(data['current'], 3)
-            })
-            f.seek(0)
-            json.dump(logs, f, indent=2)
+            if should_log:
+                logs.append({
+                    'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+                    'power': round(data['power'], 2),
+                    'voltage': round(data['voltage'], 1),
+                    'current': round(data['current'], 3)
+                })
+                # Keep only last 1000 entries to prevent file from growing too large
+                if len(logs) > 1000:
+                    logs = logs[-1000:]
+                f.seek(0)
+                json.dump(logs, f, indent=2)
+                f.truncate()
+    except Exception as e:
+        print(f"Error logging energy data: {e}")
 
 def get_energy_logs(date=None):
     """Get energy logs, optionally filtered by date"""
-    with open(DATA_FILES['energy_logs'], 'r') as f:
-        logs = json.load(f)
-    
-    if date:
-        return [log for log in logs if log['timestamp'].startswith(date)]
-    return logs
+    try:
+        with open(DATA_FILES['energy_logs'], 'r') as f:
+            logs = json.load(f)
+        
+        if date:
+            return [log for log in logs if log['timestamp'].startswith(date)]
+        return logs
+    except Exception as e:
+        print(f"Error reading energy logs: {e}")
+        return []
 
 def get_available_dates():
     """Get unique dates with logged data"""
-    with open(DATA_FILES['energy_logs'], 'r') as f:
-        logs = json.load(f)
-    
-    dates = set()
-    for log in logs:
-        date = log['timestamp'].split()[0]
-        dates.add(date)
-    
-    return sorted(dates, reverse=True)[:30]  # Last 30 days
+    try:
+        with open(DATA_FILES['energy_logs'], 'r') as f:
+            logs = json.load(f)
+        
+        dates = set()
+        for log in logs:
+            date = log['timestamp'].split()[0]
+            dates.add(date)
+        
+        return sorted(dates, reverse=True)[:30]  # Last 30 days
+    except Exception as e:
+        print(f"Error getting available dates: {e}")
+        return []
 
 def calculate_total_consumption(logs):
     """Calculate total energy consumption in kWh from logs"""
@@ -121,16 +119,6 @@ def calculate_total_consumption(logs):
     # Convert to kWh
     return total_wh / 1000.0
 
-def cleanup_node_process():
-    print("Shutting down Node.js Tuya monitor...")
-    node_process.terminate()
-    try:
-        node_process.wait(timeout=5)
-    except subprocess.TimeoutExpired:
-        node_process.kill()
-
-atexit.register(cleanup_node_process)
-
 @app.route('/')
 def dashboard():
     return render_template('dashboard.html')
@@ -138,7 +126,6 @@ def dashboard():
 @app.route('/manual')
 def manual():
     return render_template('manual.html')
-
 
 @app.route('/history')
 def history():
@@ -168,26 +155,44 @@ def history():
 
 @app.route('/api/status')
 def get_status():
-    data = device.get_status()
-    log_energy_data()  # Log data each time we check status
-    return jsonify(data)
+    try:
+        data = device.get_status()
+        log_energy_data()  # Log data each time we check status
+        return jsonify(data)
+    except Exception as e:
+        return jsonify({'error': str(e), 'connected': False}), 500
 
 @app.route('/api/turn_on', methods=['POST'])
 def turn_on():
-    result = device.turn_on()
-    return jsonify(result)
+    try:
+        result = device.turn_on()
+        return jsonify(result)
+    except Exception as e:
+        return jsonify({'error': str(e), 'success': False}), 500
 
 @app.route('/api/turn_off', methods=['POST'])
 def turn_off():
-    result = device.turn_off()
-    return jsonify(result)
+    try:
+        result = device.turn_off()
+        return jsonify(result)
+    except Exception as e:
+        return jsonify({'error': str(e), 'success': False}), 500
 
 @app.teardown_appcontext
 def shutdown(exception=None):
-    device.stop_keep_alive()
+    try:
+        device.stop_keep_alive()
+    except:
+        pass
 
 # Register cleanup
 atexit.register(shutdown)
 
+# Health check endpoint for Render
+@app.route('/health')
+def health_check():
+    return jsonify({'status': 'healthy', 'timestamp': datetime.now().isoformat()})
+
 if __name__ == '__main__':
-    app.run(debug=True)
+    port = int(os.environ.get('PORT', 5000))
+    app.run(host='0.0.0.0', port=port, debug=False)

@@ -3,10 +3,10 @@ const chalk = require('chalk').default;
 
 // Configuration - REPLACE WITH YOUR VALUES
 const deviceConfig = {
-  id: "bf493814f4d1067dcbqvx5",      // Tuya device ID
-  key: "j=R&!@ff1&EsyGTU",           // Tuya local key
-  ip: "192.168.0.111",               // Local IP (optional, but recommended)
-  version: '3.5'                     // Device protocol version: 3.1, 3.3, or 3.5
+  id: "bfb3add99edf07da8dzkc8",      // Tuya device ID
+  key: ")SN<o5Z@5xd(hp02",           // Tuya local key
+  ip: "192.168.68.104",               // Local IP (optional, but recommended)
+  version: '3.3'                     // Device protocol version: 3.1, 3.3, or 3.5
 };
 
 // Initialize device

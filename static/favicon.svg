@@ -1,0 +1,32 @@
+<!-- static/favicon.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle with subtle gradient -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00c6ff"/>
+      <stop offset="100%" stop-color="#7b2ff7"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2f3ff"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="32" cy="32" r="30" fill="url(#bg)"/>
+
+  <!-- Plug prongs -->
+  <rect x="22" y="14" width="4" height="10" rx="1" fill="#ffffff" opacity="0.9"/>
+  <rect x="38" y="14" width="4" height="10" rx="1" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Plug body -->
+  <rect x="20" y="22" width="24" height="18" rx="6" fill="rgba(0,0,0,0.15)"/>
+  <rect x="21.5" y="23.5" width="21" height="15" rx="5" fill="#ffffff"/>
+
+  <!-- Lightning bolt inside plug -->
+  <path d="M32 25 l-4 9 h4 l-2 8 l8-11 h-5 l3-6z"
+        fill="url(#bolt)"/>
+
+  <!-- Cable curve -->
+  <path d="M32 40 C34 46, 40 48, 46 44" stroke="rgba(255,255,255,0.9)" stroke-width="2.4" fill="none"/>
+
+</svg>

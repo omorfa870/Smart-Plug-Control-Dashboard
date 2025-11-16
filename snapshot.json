@@ -1,0 +1,21 @@
+{
+    "timestamp": 1763032152.7885385,
+    "devices": [
+        {
+            "id": "bfb3add99edf07da8dzkc8",
+            "ip": "192.168.68.104",
+            "active": 2,
+            "encrypt": true,
+            "productKey": "keym9qkuywghyrvs",
+            "name": "",
+            "key": "",
+            "mac": "",
+            "ability": 0,
+            "token": "",
+            "wf_cfg": "",
+            "dev_type": "default",
+            "origin": "broadcast",
+            "ver": "3.3"
+        }
+    ]
+}

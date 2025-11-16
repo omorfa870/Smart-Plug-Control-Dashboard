@@ -1,162 +1,255 @@
 {% extends "base.html" %}
-
-{% block title %}Dashboard{% endblock %}
+{% set active_page = 'dashboard' %}
+{% block title %}Dashboard — Power Usage Controller{% endblock %}
 
 {% block content %}
 <div class="dashboard">
-    <div class="stats-container">
-        <div class="stat-card">
-            <div class="stat-title">Device Status</div>
-            <div id="deviceStatus" class="stat-value status-offline">OFFLINE</div>
-            <div id="statusMessage" class="stat-change">Checking connection...</div>
+
+    <!-- TOP SECTION: DEVICE STATUS + METRICS -->
+    <div class="dashboard-top">
+
+        <!-- DEVICE STATUS CARD -->
+        <div class="device-card">
+            <div class="device-card-header">
+                <div id="statusDot" class="status-dot dot-offline"></div>
+
+                <div class="device-status-main">
+                    <div class="stat-title">Device Status</div>
+                    <div id="deviceStatus" class="stat-value status-offline">OFFLINE</div>
+                </div>
+
+                <span id="statusChip" class="status-chip chip-offline">
+                    Disconnected
+                </span>
+            </div>
+
+            <p id="statusMessage" class="status-message">
+                Checking connection...
+            </p>
+
+            <div class="device-meta">
+                <span id="lastUpdated">Last updated: —</span>
+            </div>
         </div>
-        <!-- Metrics Cards in one line -->
-        <div class="metrics-row">
+
+        <!-- METRICS CARDS -->
+        <div class="metrics-grid">
             <div class="metric-card">
-                <div class="metric-label">Power</div>
+                <div class="metric-header">
+                    <span class="metric-icon metric-icon-power">⚡</span>
+                    <span class="metric-label">Power</span>
+                </div>
                 <div class="metric-value" id="powerValue">0.00</div>
                 <div class="metric-unit">Watts</div>
+                <div class="metric-bar metric-bar-power"></div>
             </div>
+
             <div class="metric-card">
-                <div class="metric-label">Voltage</div>
+                <div class="metric-header">
+                    <span class="metric-icon metric-icon-voltage">🔌</span>
+                    <span class="metric-label">Voltage</span>
+                </div>
                 <div class="metric-value" id="voltageValue">0.0</div>
                 <div class="metric-unit">Volts</div>
+                <div class="metric-bar metric-bar-voltage"></div>
             </div>
+
             <div class="metric-card">
-                <div class="metric-label">Current</div>
+                <div class="metric-header">
+                    <span class="metric-icon metric-icon-current">🌊</span>
+                    <span class="metric-label">Current</span>
+                </div>
                 <div class="metric-value" id="currentValue">0.000</div>
                 <div class="metric-unit">Amps</div>
+                <div class="metric-bar metric-bar-current"></div>
             </div>
         </div>
     </div>
 
+    <!-- CONTROL PANEL -->
     <div class="control-panel">
-        <button id="btnTurnOn" class="btn-on">Turn ON</button>
-        <button id="btnTurnOff" class="btn-off">Turn OFF</button>
+        <div class="control-text">
+            <h3>Device Controls</h3>
+            <p>Instantly switch the plug on or off. Status updates in real time.</p>
+        </div>
+
+        <div class="control-buttons">
+            <button id="btnTurnOn" class="btn-on">Turn ON</button>
+            <button id="btnTurnOff" class="btn-off">Turn OFF</button>
+        </div>
     </div>
-    
-    <h2>Energy Usage Charts</h2>
-    <div class="charts-container">
-        <canvas id="powerChart"></canvas>
-        <canvas id="voltageChart"></canvas>
-        <canvas id="currentChart"></canvas>
+
+    <!-- CHARTS SECTION -->
+    <div class="charts-section">
+        <div class="charts-section-header">
+            <h2>Energy Usage</h2>
+            <p>Live trends for power, voltage and current over time.</p>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-card">
+                <div class="chart-card-header">
+                    <div class="chart-title">
+                        <span class="chart-icon chart-icon-power">⚡</span>
+                        <span>Power</span>
+                    </div>
+                    <span class="chart-unit">Watts</span>
+                </div>
+                <canvas id="powerChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-card-header">
+                    <div class="chart-title">
+                        <span class="chart-icon chart-icon-voltage">🔌</span>
+                        <span>Voltage</span>
+                    </div>
+                    <span class="chart-unit">Volts</span>
+                </div>
+                <canvas id="voltageChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-card-header">
+                    <div class="chart-title">
+                        <span class="chart-icon chart-icon-current">🌊</span>
+                        <span>Current</span>
+                    </div>
+                    <span class="chart-unit">Amps</span>
+                </div>
+                <canvas id="currentChart"></canvas>
+            </div>
+        </div>
     </div>
 </div>
 {% endblock %}
 
 {% block scripts %}
 <script>
-    
-const powerChart = new Chart(document.getElementById('powerChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: [],
-        datasets: [{
-            label: 'Power (W)',
-            data: [],
-            borderColor: 'rgba(75, 192, 192, 1)',
-            backgroundColor: 'rgba(75, 192, 192, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
+/* ========================
+   Shared chart options
+   ======================== */
+const baseChartOptions = {
+    responsive: true,
+    maintainAspectRatio: false,  // height controlled by CSS
+    interaction: {
+        mode: 'index',
+        intersect: false
     },
-    options: {
-        responsive: true,
-        maintainAspectRatio: true, // Add this to prevent shrinking
-        aspectRatio: 2,
-        scales: { 
-            y: { 
-                beginAtZero: true,
-                min: 0 // Force y-axis to start at 0
+    plugins: {
+        legend: {
+            display: false
+        },
+        tooltip: {
+            backgroundColor: 'rgba(15, 23, 42, 0.95)',
+            titleColor: '#e5e7eb',
+            bodyColor: '#f9fafb',
+            borderColor: 'rgba(148, 163, 184, 0.4)',
+            borderWidth: 1,
+            padding: 8,
+            cornerRadius: 8,
+            displayColors: false
+        }
+    },
+    scales: {
+        x: {
+            ticks: {
+                color: '#6b7280',
+                maxRotation: 45,
+                minRotation: 45,
+                autoSkip: true,
+                maxTicksLimit: 10,
+                font: { size: 11 }
             },
-            x: { 
-                display: true, 
-                title: { 
-                    display: true, 
-                    text: 'Time' 
-                } 
+            grid: {
+                display: false
+            },
+            border: {
+                color: '#e5e7eb'
+            }
+        },
+        y: {
+            beginAtZero: true,
+            ticks: {
+                color: '#6b7280',
+                font: { size: 11 }
+            },
+            grid: {
+                color: 'rgba(209, 213, 219, 0.6)',
+                drawBorder: false
+            },
+            border: {
+                color: '#e5e7eb'
             }
         }
-    }
-});
-
-const voltageChart = new Chart(document.getElementById('voltageChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: [],
-        datasets: [{
-            label: 'Voltage (V)',
-            data: [],
-            borderColor: 'rgba(54, 162, 235, 1)',
-            backgroundColor: 'rgba(54, 162, 235, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
     },
-    options: {
-        responsive: true,
-        maintainAspectRatio: true, // Add this to prevent shrinking
-        aspectRatio: 2,
-        scales: { 
-            y: { 
-                beginAtZero: true,
-                min: 0 // Force y-axis to start at 0
-            },
-            x: { 
-                display: true, 
-                title: { 
-                    display: true, 
-                    text: 'Time' 
-                } 
-            }
+    layout: {
+        padding: {
+            top: 6,
+            right: 10,
+            bottom: 4,
+            left: 0
         }
     }
-});
+};
 
-const currentChart = new Chart(document.getElementById('currentChart').getContext('2d'), {
-    type: 'line',
-    data: {
-        labels: [],
-        datasets: [{
-            label: 'Current (A)',
-            data: [],
-            borderColor: 'rgba(255, 99, 132, 1)',
-            backgroundColor: 'rgba(255, 99, 132, 0.2)',
-            borderWidth: 2,
-            tension: 0.1,
-            fill: true
-        }]
-    },
-    options: {
-        responsive: true,
-        maintainAspectRatio: true, // Add this to prevent shrinking
-        aspectRatio: 2,
-        scales: { 
-            y: { 
-                beginAtZero: true,
-                min: 0 // Force y-axis to start at 0
-            },
-            x: { 
-                display: true, 
-                title: { 
-                    display: true, 
-                    text: 'Time' 
-                } 
-            }
-        }
-    }
-});
+function createLineChart(ctx, lineColor, fillColor) {
+    return new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: [],
+            datasets: [{
+                data: [],
+                borderColor: lineColor,
+                backgroundColor: fillColor,
+                borderWidth: 2,
+                tension: 0.35,
+                pointRadius: 3,
+                pointHoverRadius: 5,
+                pointHitRadius: 8,
+                fill: true
+            }]
+        },
+        options: baseChartOptions
+    });
+}
 
+/* ========================
+   Chart instances
+   ======================== */
+const powerChart   = createLineChart(
+    document.getElementById('powerChart').getContext('2d'),
+    'rgba(75, 192, 192, 1)',
+    'rgba(75, 192, 192, 0.18)'
+);
+
+const voltageChart = createLineChart(
+    document.getElementById('voltageChart').getContext('2d'),
+    'rgba(54, 162, 235, 1)',
+    'rgba(54, 162, 235, 0.18)'
+);
+
+const currentChart = createLineChart(
+    document.getElementById('currentChart').getContext('2d'),
+    'rgba(255, 99, 132, 1)',
+    'rgba(255, 99, 132, 0.18)'
+);
+
+/* ========================
+   Live data + UI updates
+   ======================== */
 async function updateData() {
     const res = await fetch('/api/status');
     const data = await res.json();
     const now = new Date().toLocaleTimeString();
 
-    const statusCard = document.getElementById('deviceStatus');
-    const statusMessage = document.getElementById('statusMessage');
-    const powerValue = document.getElementById('powerValue');
+    const statusCard   = document.getElementById('deviceStatus');
+    const statusMsg    = document.getElementById('statusMessage');
+    const statusChip   = document.getElementById('statusChip');
+    const statusDot    = document.getElementById('statusDot');
+    const lastUpdated  = document.getElementById('lastUpdated');
+
+    const powerValue   = document.getElementById('powerValue');
     const voltageValue = document.getElementById('voltageValue');
     const currentValue = document.getElementById('currentValue');
 
@@ -164,92 +257,130 @@ async function updateData() {
         if (data.power > 0) {
             statusCard.textContent = "ONLINE";
             statusCard.className = "stat-value status-online";
-            statusMessage.textContent = "Device is running";
-            statusMessage.style.color = "#4CAF50";
+            statusMsg.textContent = "Device is running";
+            statusMsg.style.color = "#4CAF50";
+            statusChip.textContent = "Running";
+            statusChip.className = "status-chip chip-online";
+            statusDot.className = "status-dot dot-online";
         } else {
             statusCard.textContent = "STANDBY";
             statusCard.className = "stat-value status-standby";
-            statusMessage.textContent = "Device is ready";
-            statusMessage.style.color = "#FFC107";
+            statusMsg.textContent = "Device is ready";
+            statusMsg.style.color = "#FFC107";
+            statusChip.textContent = "Standby";
+            statusChip.className = "status-chip chip-standby";
+            statusDot.className = "status-dot dot-standby";
         }
-        
-        powerValue.textContent = data.power.toFixed(2);
+
+        powerValue.textContent   = data.power.toFixed(2);
         voltageValue.textContent = data.voltage.toFixed(1);
         currentValue.textContent = data.current.toFixed(3);
-        
-        // Update charts
+
+        if (lastUpdated) {
+            lastUpdated.textContent = "Last updated: " + now;
+        }
+
+        // Update chart data
         powerChart.data.labels.push(now);
         powerChart.data.datasets[0].data.push(data.power);
-        
+
         voltageChart.data.labels.push(now);
         voltageChart.data.datasets[0].data.push(data.voltage);
-        
+
         currentChart.data.labels.push(now);
         currentChart.data.datasets[0].data.push(data.current);
-        
-        // Limit data points to 50
+
+        // Limit data points
         if (powerChart.data.labels.length > 50) {
             powerChart.data.labels.shift();
             powerChart.data.datasets[0].data.shift();
+
             voltageChart.data.labels.shift();
             voltageChart.data.datasets[0].data.shift();
+
             currentChart.data.labels.shift();
             currentChart.data.datasets[0].data.shift();
         }
-        
+
         powerChart.update();
         voltageChart.update();
         currentChart.update();
     } else {
         statusCard.textContent = "OFFLINE";
-        statusCard.className = "stat-value status-offline";
-        statusMessage.textContent = "Device not connected";
-        statusMessage.style.color = "#F44336";
-        powerValue.textContent = "0.00";
+        statusCard.className   = "stat-value status-offline";
+        statusMsg.textContent  = "Device not connected";
+        statusMsg.style.color  = "#F44336";
+
+        statusChip.textContent = "Disconnected";
+        statusChip.className   = "status-chip chip-offline";
+        statusDot.className    = "status-dot dot-offline";
+
+        powerValue.textContent   = "0.00";
         voltageValue.textContent = "0.0";
         currentValue.textContent = "0.000";
+
+        if (lastUpdated) {
+            lastUpdated.textContent = "Last updated: —";
+        }
     }
 }
 
+/* ========================
+   Control buttons
+   ======================== */
 document.getElementById('btnTurnOn').addEventListener('click', async () => {
     const statusCard = document.getElementById('deviceStatus');
-    const statusMessage = document.getElementById('statusMessage');
-    
+    const statusMsg  = document.getElementById('statusMessage');
+    const statusChip = document.getElementById('statusChip');
+    const statusDot  = document.getElementById('statusDot');
+
     statusCard.textContent = "CONNECTING";
-    statusCard.className = "stat-value status-processing";
-    statusMessage.textContent = "Turning device ON...";
-    statusMessage.style.color = "#2196F3";
-    
+    statusCard.className   = "stat-value status-processing";
+    statusMsg.textContent  = "Turning device ON...";
+    statusMsg.style.color  = "#2196F3";
+    statusChip.textContent = "Processing";
+    statusChip.className   = "status-chip chip-processing";
+    statusDot.className    = "status-dot dot-processing";
+
     try {
-        const res = await fetch('/api/turn_on', { method: 'POST' });
-        const data = await res.json();
-        updateData(); // Refresh status immediately
+        await fetch('/api/turn_on', { method: 'POST' });
+        updateData();
     } catch (error) {
         statusCard.textContent = "ERROR";
-        statusCard.className = "stat-value status-error";
-        statusMessage.textContent = "Failed to turn ON";
-        statusMessage.style.color = "#F44336";
+        statusCard.className   = "stat-value status-error";
+        statusMsg.textContent  = "Failed to turn ON";
+        statusMsg.style.color  = "#F44336";
+        statusChip.textContent = "Error";
+        statusChip.className   = "status-chip chip-error";
+        statusDot.className    = "status-dot dot-offline";
     }
 });
 
 document.getElementById('btnTurnOff').addEventListener('click', async () => {
     const statusCard = document.getElementById('deviceStatus');
-    const statusMessage = document.getElementById('statusMessage');
-    
+    const statusMsg  = document.getElementById('statusMessage');
+    const statusChip = document.getElementById('statusChip');
+    const statusDot  = document.getElementById('statusDot');
+
     statusCard.textContent = "CONNECTING";
-    statusCard.className = "stat-value status-processing";
-    statusMessage.textContent = "Turning device OFF...";
-    statusMessage.style.color = "#2196F3";
-    
+    statusCard.className   = "stat-value status-processing";
+    statusMsg.textContent  = "Turning device OFF...";
+    statusMsg.style.color  = "#2196F3";
+    statusChip.textContent = "Processing";
+    statusChip.className   = "status-chip chip-processing";
+    statusDot.className    = "status-dot dot-processing";
+
     try {
-        const res = await fetch('/api/turn_off', { method: 'POST' });
-        const data = await res.json();
-        updateData(); // Refresh status immediately
+        await fetch('/api/turn_off', { method: 'POST' });
+        updateData();
     } catch (error) {
         statusCard.textContent = "ERROR";
-        statusCard.className = "stat-value status-error";
-        statusMessage.textContent = "Failed to turn OFF";
-        statusMessage.style.color = "#F44336";
+        statusCard.className   = "stat-value status-error";
+        statusMsg.textContent  = "Failed to turn OFF";
+        statusMsg.style.color  = "#F44336";
+        statusChip.textContent = "Error";
+        statusChip.className   = "status-chip chip-error";
+        statusDot.className    = "status-dot dot-offline";
     }
 });
 
