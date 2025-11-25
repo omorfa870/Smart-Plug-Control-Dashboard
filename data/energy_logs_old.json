@@ -1,0 +1,6002 @@
+[
+  {
+    "timestamp": "2025-07-23 07:38:40",
+    "power": 0.0,
+    "voltage": 229.5,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 15:53:32",
+    "power": 64.9,
+    "voltage": 208.2,
+    "current": 0.514
+  },
+  {
+    "timestamp": "2025-07-23 15:55:25",
+    "power": 57.0,
+    "voltage": 221.2,
+    "current": 0.444
+  },
+  {
+    "timestamp": "2025-07-23 16:00:33",
+    "power": 56.8,
+    "voltage": 222.4,
+    "current": 0.443
+  },
+  {
+    "timestamp": "2025-07-23 16:14:34",
+    "power": 55.0,
+    "voltage": 225.7,
+    "current": 0.424
+  },
+  {
+    "timestamp": "2025-07-23 16:21:06",
+    "power": 54.3,
+    "voltage": 225.7,
+    "current": 0.418
+  },
+  {
+    "timestamp": "2025-07-23 16:26:16",
+    "power": 54.3,
+    "voltage": 225.7,
+    "current": 0.418
+  },
+  {
+    "timestamp": "2025-07-23 16:31:49",
+    "power": 54.3,
+    "voltage": 225.7,
+    "current": 0.418
+  },
+  {
+    "timestamp": "2025-07-23 16:34:25",
+    "power": 62.4,
+    "voltage": 221.2,
+    "current": 0.48
+  },
+  {
+    "timestamp": "2025-07-23 16:45:41",
+    "power": 61.3,
+    "voltage": 221.6,
+    "current": 0.475
+  },
+  {
+    "timestamp": "2025-07-23 16:47:09",
+    "power": 61.0,
+    "voltage": 222.0,
+    "current": 0.48
+  },
+  {
+    "timestamp": "2025-07-23 16:47:09",
+    "power": 61.1,
+    "voltage": 222.0,
+    "current": 0.473
+  },
+  {
+    "timestamp": "2025-07-23 16:49:35",
+    "power": 72.6,
+    "voltage": 221.2,
+    "current": 0.537
+  },
+  {
+    "timestamp": "2025-07-23 16:49:46",
+    "power": 98.2,
+    "voltage": 221.6,
+    "current": 0.685
+  },
+  {
+    "timestamp": "2025-07-23 16:49:55",
+    "power": 100.3,
+    "voltage": 221.6,
+    "current": 0.697
+  },
+  {
+    "timestamp": "2025-07-23 16:50:09",
+    "power": 97.5,
+    "voltage": 221.6,
+    "current": 0.682
+  },
+  {
+    "timestamp": "2025-07-23 16:51:17",
+    "power": 96.3,
+    "voltage": 221.2,
+    "current": 0.678
+  },
+  {
+    "timestamp": "2025-07-23 16:52:35",
+    "power": 94.9,
+    "voltage": 221.6,
+    "current": 0.671
+  },
+  {
+    "timestamp": "2025-07-23 16:53:07",
+    "power": 72.7,
+    "voltage": 220.8,
+    "current": 0.521
+  },
+  {
+    "timestamp": "2025-07-23 16:53:17",
+    "power": 43.7,
+    "voltage": 220.8,
+    "current": 0.368
+  },
+  {
+    "timestamp": "2025-07-23 16:53:25",
+    "power": 0.0,
+    "voltage": 221.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 16:58:35",
+    "power": 0.0,
+    "voltage": 224.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:03:36",
+    "power": 0.0,
+    "voltage": 224.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:08:37",
+    "power": 0.0,
+    "voltage": 223.6,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:13:40",
+    "power": 0.0,
+    "voltage": 224.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:18:45",
+    "power": 0.0,
+    "voltage": 224.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:24:16",
+    "power": 0.0,
+    "voltage": 224.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:29:20",
+    "power": 0.0,
+    "voltage": 227.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:34:34",
+    "power": 0.0,
+    "voltage": 228.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:39:40",
+    "power": 0.0,
+    "voltage": 228.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:44:50",
+    "power": 0.0,
+    "voltage": 230.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:50:00",
+    "power": 0.0,
+    "voltage": 230.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 17:51:51",
+    "power": 73.4,
+    "voltage": 231.3,
+    "current": 0.548
+  },
+  {
+    "timestamp": "2025-07-23 17:52:00",
+    "power": 83.7,
+    "voltage": 231.3,
+    "current": 0.555
+  },
+  {
+    "timestamp": "2025-07-23 17:52:10",
+    "power": 90.9,
+    "voltage": 231.3,
+    "current": 0.615
+  },
+  {
+    "timestamp": "2025-07-23 17:52:27",
+    "power": 93.3,
+    "voltage": 231.7,
+    "current": 0.623
+  },
+  {
+    "timestamp": "2025-07-23 17:52:33",
+    "power": 91.6,
+    "voltage": 231.7,
+    "current": 0.615
+  },
+  {
+    "timestamp": "2025-07-23 17:52:50",
+    "power": 89.4,
+    "voltage": 231.3,
+    "current": 0.603
+  },
+  {
+    "timestamp": "2025-07-23 17:53:00",
+    "power": 86.8,
+    "voltage": 231.7,
+    "current": 0.585
+  },
+  {
+    "timestamp": "2025-07-23 17:53:41",
+    "power": 88.2,
+    "voltage": 231.7,
+    "current": 0.595
+  },
+  {
+    "timestamp": "2025-07-23 17:54:00",
+    "power": 86.8,
+    "voltage": 231.7,
+    "current": 0.591
+  },
+  {
+    "timestamp": "2025-07-23 17:54:10",
+    "power": 85.4,
+    "voltage": 232.2,
+    "current": 0.584
+  },
+  {
+    "timestamp": "2025-07-23 17:56:20",
+    "power": 84.1,
+    "voltage": 233.1,
+    "current": 0.579
+  },
+  {
+    "timestamp": "2025-07-23 17:57:30",
+    "power": 82.5,
+    "voltage": 232.6,
+    "current": 0.577
+  },
+  {
+    "timestamp": "2025-07-23 17:59:10",
+    "power": 80.5,
+    "voltage": 232.2,
+    "current": 0.559
+  },
+  {
+    "timestamp": "2025-07-23 18:01:01",
+    "power": 79.4,
+    "voltage": 232.2,
+    "current": 0.551
+  },
+  {
+    "timestamp": "2025-07-23 18:02:34",
+    "power": 78.0,
+    "voltage": 232.6,
+    "current": 0.546
+  },
+  {
+    "timestamp": "2025-07-23 18:04:22",
+    "power": 76.8,
+    "voltage": 233.5,
+    "current": 0.539
+  },
+  {
+    "timestamp": "2025-07-23 18:06:32",
+    "power": 75.6,
+    "voltage": 233.5,
+    "current": 0.531
+  },
+  {
+    "timestamp": "2025-07-23 18:08:50",
+    "power": 74.4,
+    "voltage": 232.6,
+    "current": 0.527
+  },
+  {
+    "timestamp": "2025-07-23 18:11:20",
+    "power": 73.3,
+    "voltage": 232.6,
+    "current": 0.518
+  },
+  {
+    "timestamp": "2025-07-23 18:15:00",
+    "power": 72.2,
+    "voltage": 233.1,
+    "current": 0.497
+  },
+  {
+    "timestamp": "2025-07-23 18:18:00",
+    "power": 71.1,
+    "voltage": 232.6,
+    "current": 0.509
+  },
+  {
+    "timestamp": "2025-07-23 18:23:10",
+    "power": 70.6,
+    "voltage": 233.1,
+    "current": 0.502
+  },
+  {
+    "timestamp": "2025-07-23 18:28:13",
+    "power": 70.6,
+    "voltage": 232.6,
+    "current": 0.501
+  },
+  {
+    "timestamp": "2025-07-23 18:33:20",
+    "power": 71.0,
+    "voltage": 220.8,
+    "current": 0.532
+  },
+  {
+    "timestamp": "2025-07-23 18:35:30",
+    "power": 69.7,
+    "voltage": 220.4,
+    "current": 0.524
+  },
+  {
+    "timestamp": "2025-07-23 18:40:40",
+    "power": 69.7,
+    "voltage": 219.2,
+    "current": 0.532
+  },
+  {
+    "timestamp": "2025-07-23 18:45:50",
+    "power": 68.7,
+    "voltage": 216.4,
+    "current": 0.533
+  },
+  {
+    "timestamp": "2025-07-23 18:50:52",
+    "power": 68.7,
+    "voltage": 213.7,
+    "current": 0.543
+  },
+  {
+    "timestamp": "2025-07-23 18:56:00",
+    "power": 68.5,
+    "voltage": 211.5,
+    "current": 0.548
+  },
+  {
+    "timestamp": "2025-07-23 19:00:22",
+    "power": 61.2,
+    "voltage": 208.2,
+    "current": 0.5
+  },
+  {
+    "timestamp": "2025-07-23 19:00:30",
+    "power": 43.7,
+    "voltage": 208.2,
+    "current": 0.03
+  },
+  {
+    "timestamp": "2025-07-23 19:00:42",
+    "power": 0.0,
+    "voltage": 208.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:05:51",
+    "power": 0.0,
+    "voltage": 208.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:11:00",
+    "power": 0.0,
+    "voltage": 209.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:16:03",
+    "power": 0.0,
+    "voltage": 213.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:21:14",
+    "power": 0.0,
+    "voltage": 217.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:26:20",
+    "power": 0.0,
+    "voltage": 216.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:36:51",
+    "power": 0.0,
+    "voltage": 216.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:41:52",
+    "power": 0.0,
+    "voltage": 216.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:47:04",
+    "power": 0.0,
+    "voltage": 214.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 19:47:13",
+    "power": 45.1,
+    "voltage": 214.9,
+    "current": 0.488
+  },
+  {
+    "timestamp": "2025-07-23 19:47:23",
+    "power": 81.5,
+    "voltage": 215.3,
+    "current": 0.603
+  },
+  {
+    "timestamp": "2025-07-23 19:47:33",
+    "power": 71.3,
+    "voltage": 215.3,
+    "current": 0.538
+  },
+  {
+    "timestamp": "2025-07-23 19:47:54",
+    "power": 70.2,
+    "voltage": 214.9,
+    "current": 0.535
+  },
+  {
+    "timestamp": "2025-07-23 19:48:24",
+    "power": 67.9,
+    "voltage": 214.9,
+    "current": 0.518
+  },
+  {
+    "timestamp": "2025-07-23 19:48:33",
+    "power": 66.5,
+    "voltage": 214.9,
+    "current": 0.512
+  },
+  {
+    "timestamp": "2025-07-23 19:50:27",
+    "power": 65.4,
+    "voltage": 215.3,
+    "current": 0.506
+  },
+  {
+    "timestamp": "2025-07-23 19:52:45",
+    "power": 64.1,
+    "voltage": 215.6,
+    "current": 0.503
+  },
+  {
+    "timestamp": "2025-07-23 19:55:15",
+    "power": 63.0,
+    "voltage": 216.0,
+    "current": 0.493
+  },
+  {
+    "timestamp": "2025-07-23 19:57:48",
+    "power": 61.8,
+    "voltage": 216.4,
+    "current": 0.485
+  },
+  {
+    "timestamp": "2025-07-23 20:00:50",
+    "power": 60.7,
+    "voltage": 216.8,
+    "current": 0.475
+  },
+  {
+    "timestamp": "2025-07-23 20:03:55",
+    "power": 59.5,
+    "voltage": 218.4,
+    "current": 0.467
+  },
+  {
+    "timestamp": "2025-07-23 20:07:43",
+    "power": 58.3,
+    "voltage": 218.0,
+    "current": 0.46
+  },
+  {
+    "timestamp": "2025-07-23 20:08:16",
+    "power": 59.5,
+    "voltage": 218.0,
+    "current": 0.466
+  },
+  {
+    "timestamp": "2025-07-23 20:25:35",
+    "power": 57.4,
+    "voltage": 212.6,
+    "current": 0.465
+  },
+  {
+    "timestamp": "2025-07-23 20:30:43",
+    "power": 56.9,
+    "voltage": 212.6,
+    "current": 0.459
+  },
+  {
+    "timestamp": "2025-07-23 20:34:58",
+    "power": 56.7,
+    "voltage": 212.6,
+    "current": 0.452
+  },
+  {
+    "timestamp": "2025-07-23 20:34:58",
+    "power": 56.5,
+    "voltage": 212.2,
+    "current": 0.461
+  },
+  {
+    "timestamp": "2025-07-23 20:37:07",
+    "power": 56.0,
+    "voltage": 212.2,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:37:07",
+    "power": 56.0,
+    "voltage": 212.2,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:38:21",
+    "power": 56.0,
+    "voltage": 212.2,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:39:43",
+    "power": 56.0,
+    "voltage": 213.4,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:40:38",
+    "power": 56.0,
+    "voltage": 213.4,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:42:18",
+    "power": 56.0,
+    "voltage": 213.4,
+    "current": 0.456
+  },
+  {
+    "timestamp": "2025-07-23 20:43:04",
+    "power": 55.6,
+    "voltage": 215.3,
+    "current": 0.447
+  },
+  {
+    "timestamp": "2025-07-23 20:43:04",
+    "power": 55.6,
+    "voltage": 215.3,
+    "current": 0.447
+  },
+  {
+    "timestamp": "2025-07-23 20:43:04",
+    "power": 55.6,
+    "voltage": 215.3,
+    "current": 0.447
+  },
+  {
+    "timestamp": "2025-07-23 20:48:07",
+    "power": 55.5,
+    "voltage": 215.3,
+    "current": 0.433
+  },
+  {
+    "timestamp": "2025-07-23 21:22:53",
+    "power": 0.0,
+    "voltage": 220.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 22:04:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 22:10:15",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 22:30:06",
+    "power": 0.0,
+    "voltage": 220.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 22:32:18",
+    "power": 111.9,
+    "voltage": 220.4,
+    "current": 0.787
+  },
+  {
+    "timestamp": "2025-07-23 22:33:16",
+    "power": 101.2,
+    "voltage": 220.0,
+    "current": 0.733
+  },
+  {
+    "timestamp": "2025-07-23 22:34:16",
+    "power": 98.9,
+    "voltage": 220.4,
+    "current": 0.715
+  },
+  {
+    "timestamp": "2025-07-23 23:32:27",
+    "power": 0.0,
+    "voltage": 222.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 23:57:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-23 23:58:06",
+    "power": 75.3,
+    "voltage": 222.0,
+    "current": 0.556
+  },
+  {
+    "timestamp": "2025-07-24 00:01:17",
+    "power": 72.9,
+    "voltage": 222.8,
+    "current": 0.537
+  },
+  {
+    "timestamp": "2025-07-31 00:06:43",
+    "power": 13.1,
+    "voltage": 238.6,
+    "current": 0.158
+  },
+  {
+    "timestamp": "2025-07-31 00:14:02",
+    "power": 23.1,
+    "voltage": 238.6,
+    "current": 0.196
+  },
+  {
+    "timestamp": "2025-07-31 00:19:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 00:24:04",
+    "power": 25.4,
+    "voltage": 238.1,
+    "current": 0.137
+  },
+  {
+    "timestamp": "2025-07-31 00:29:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 00:34:06",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 00:39:07",
+    "power": 13.2,
+    "voltage": 236.7,
+    "current": 0.137
+  },
+  {
+    "timestamp": "2025-07-31 00:44:43",
+    "power": 23.1,
+    "voltage": 235.8,
+    "current": 0.208
+  },
+  {
+    "timestamp": "2025-07-31 00:49:44",
+    "power": 25.9,
+    "voltage": 236.2,
+    "current": 0.223
+  },
+  {
+    "timestamp": "2025-07-31 00:55:44",
+    "power": 11.8,
+    "voltage": 237.2,
+    "current": 0.119
+  },
+  {
+    "timestamp": "2025-07-31 01:01:43",
+    "power": 12.0,
+    "voltage": 237.6,
+    "current": 0.12
+  },
+  {
+    "timestamp": "2025-07-31 01:06:45",
+    "power": 11.2,
+    "voltage": 239.0,
+    "current": 0.096
+  },
+  {
+    "timestamp": "2025-07-31 01:11:45",
+    "power": 12.4,
+    "voltage": 237.6,
+    "current": 0.131
+  },
+  {
+    "timestamp": "2025-07-31 01:17:44",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:22:46",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:28:46",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:34:08",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:39:45",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:44:45",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:49:45",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 01:54:49",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 02:00:43",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 02:05:43",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 02:10:43",
+    "power": 0.0,
+    "voltage": 238.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 02:15:49",
+    "power": 0.0,
+    "voltage": 240.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 02:21:43",
+    "power": 42.3,
+    "voltage": 240.0,
+    "current": 0.334
+  },
+  {
+    "timestamp": "2025-07-31 02:26:44",
+    "power": 33.5,
+    "voltage": 239.5,
+    "current": 0.234
+  },
+  {
+    "timestamp": "2025-07-31 04:21:25",
+    "power": 0.0,
+    "voltage": 242.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 04:26:25",
+    "power": 0.0,
+    "voltage": 242.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 04:31:44",
+    "power": 0.0,
+    "voltage": 244.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 10:40:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-07-31 10:49:43",
+    "power": 29.9,
+    "voltage": 226.5,
+    "current": 0.256
+  },
+  {
+    "timestamp": "2025-08-01 14:39:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-01 15:23:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-01 18:51:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-01 19:05:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 08:56:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 09:25:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 09:31:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 09:36:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 12:54:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 12:59:35",
+    "power": 26.1,
+    "voltage": 223.6,
+    "current": 0.201
+  },
+  {
+    "timestamp": "2025-08-02 13:19:18",
+    "power": 58.3,
+    "voltage": 224.4,
+    "current": 0.254
+  },
+  {
+    "timestamp": "2025-08-02 13:24:30",
+    "power": 53.8,
+    "voltage": 224.4,
+    "current": 0.259
+  },
+  {
+    "timestamp": "2025-08-02 13:33:38",
+    "power": 64.2,
+    "voltage": 225.7,
+    "current": 0.31
+  },
+  {
+    "timestamp": "2025-08-02 13:39:27",
+    "power": 53.6,
+    "voltage": 225.3,
+    "current": 0.239
+  },
+  {
+    "timestamp": "2025-08-02 13:44:30",
+    "power": 0.0,
+    "voltage": 226.1,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 13:50:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 13:55:40",
+    "power": 53.2,
+    "voltage": 227.8,
+    "current": 0.243
+  },
+  {
+    "timestamp": "2025-08-02 14:01:15",
+    "power": 54.3,
+    "voltage": 226.5,
+    "current": 0.31
+  },
+  {
+    "timestamp": "2025-08-02 14:06:15",
+    "power": 96.5,
+    "voltage": 225.3,
+    "current": 0.462
+  },
+  {
+    "timestamp": "2025-08-02 14:11:15",
+    "power": 38.0,
+    "voltage": 225.7,
+    "current": 0.192
+  },
+  {
+    "timestamp": "2025-08-02 14:16:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 14:21:33",
+    "power": 49.4,
+    "voltage": 225.7,
+    "current": 0.313
+  },
+  {
+    "timestamp": "2025-08-02 14:26:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 14:32:21",
+    "power": 70.0,
+    "voltage": 225.7,
+    "current": 0.313
+  },
+  {
+    "timestamp": "2025-08-02 14:50:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 14:55:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 15:00:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 15:06:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 15:59:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:05:06",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:14:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:21:13",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:26:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:28:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 16:30:56",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 17:41:25",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:20:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:22:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:25:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:27:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:29:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:31:06",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:33:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:35:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:37:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:39:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:41:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:43:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 18:45:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 19:39:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 19:42:20",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:25:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:27:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:30:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:33:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:36:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:38:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:40:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:42:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:44:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:48:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:50:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 20:58:48",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 21:01:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 21:25:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 21:46:12",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-08-02 23:28:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 17:48:17",
+    "power": 107.6,
+    "voltage": 238.6,
+    "current": 0.821
+  },
+  {
+    "timestamp": "2025-11-13 17:50:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 17:52:27",
+    "power": 107.3,
+    "voltage": 238.1,
+    "current": 0.817
+  },
+  {
+    "timestamp": "2025-11-13 17:54:27",
+    "power": 107.4,
+    "voltage": 239.0,
+    "current": 0.818
+  },
+  {
+    "timestamp": "2025-11-13 17:56:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 17:58:47",
+    "power": 107.9,
+    "voltage": 240.0,
+    "current": 0.821
+  },
+  {
+    "timestamp": "2025-11-13 18:01:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:04:32",
+    "power": 106.5,
+    "voltage": 238.6,
+    "current": 0.826
+  },
+  {
+    "timestamp": "2025-11-13 18:06:33",
+    "power": 106.6,
+    "voltage": 239.0,
+    "current": 0.826
+  },
+  {
+    "timestamp": "2025-11-13 18:08:33",
+    "power": 107.4,
+    "voltage": 239.0,
+    "current": 0.826
+  },
+  {
+    "timestamp": "2025-11-13 18:10:33",
+    "power": 107.7,
+    "voltage": 239.0,
+    "current": 0.822
+  },
+  {
+    "timestamp": "2025-11-13 18:13:32",
+    "power": 107.6,
+    "voltage": 239.0,
+    "current": 0.823
+  },
+  {
+    "timestamp": "2025-11-13 18:15:33",
+    "power": 108.0,
+    "voltage": 239.5,
+    "current": 0.821
+  },
+  {
+    "timestamp": "2025-11-13 18:17:33",
+    "power": 108.1,
+    "voltage": 238.1,
+    "current": 0.823
+  },
+  {
+    "timestamp": "2025-11-13 18:20:33",
+    "power": 107.3,
+    "voltage": 240.0,
+    "current": 0.824
+  },
+  {
+    "timestamp": "2025-11-13 18:24:41",
+    "power": 107.5,
+    "voltage": 240.4,
+    "current": 0.823
+  },
+  {
+    "timestamp": "2025-11-13 18:27:33",
+    "power": 108.1,
+    "voltage": 241.4,
+    "current": 0.824
+  },
+  {
+    "timestamp": "2025-11-13 18:29:33",
+    "power": 107.5,
+    "voltage": 239.5,
+    "current": 0.824
+  },
+  {
+    "timestamp": "2025-11-13 18:32:51",
+    "power": 108.6,
+    "voltage": 240.9,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-13 18:35:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:37:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:40:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:42:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:44:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 18:46:40",
+    "power": 108.8,
+    "voltage": 240.4,
+    "current": 0.823
+  },
+  {
+    "timestamp": "2025-11-13 18:48:42",
+    "power": 108.8,
+    "voltage": 240.9,
+    "current": 0.825
+  },
+  {
+    "timestamp": "2025-11-13 18:50:42",
+    "power": 109.3,
+    "voltage": 240.9,
+    "current": 0.824
+  },
+  {
+    "timestamp": "2025-11-13 18:52:42",
+    "power": 108.5,
+    "voltage": 241.4,
+    "current": 0.823
+  },
+  {
+    "timestamp": "2025-11-13 18:54:42",
+    "power": 108.3,
+    "voltage": 240.9,
+    "current": 0.825
+  },
+  {
+    "timestamp": "2025-11-13 18:56:42",
+    "power": 108.9,
+    "voltage": 241.4,
+    "current": 0.83
+  },
+  {
+    "timestamp": "2025-11-13 18:59:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:02:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:04:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:06:57",
+    "power": 109.2,
+    "voltage": 242.8,
+    "current": 0.834
+  },
+  {
+    "timestamp": "2025-11-13 19:09:01",
+    "power": 109.4,
+    "voltage": 242.8,
+    "current": 0.836
+  },
+  {
+    "timestamp": "2025-11-13 19:11:02",
+    "power": 109.1,
+    "voltage": 242.8,
+    "current": 0.835
+  },
+  {
+    "timestamp": "2025-11-13 19:13:02",
+    "power": 108.5,
+    "voltage": 242.8,
+    "current": 0.833
+  },
+  {
+    "timestamp": "2025-11-13 19:15:08",
+    "power": 109.5,
+    "voltage": 241.8,
+    "current": 0.836
+  },
+  {
+    "timestamp": "2025-11-13 19:17:13",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:19:17",
+    "power": 108.0,
+    "voltage": 241.8,
+    "current": 0.83
+  },
+  {
+    "timestamp": "2025-11-13 19:21:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:24:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:26:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:28:10",
+    "power": 8.4,
+    "voltage": 242.8,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 19:30:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:32:14",
+    "power": 8.4,
+    "voltage": 242.8,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 19:34:15",
+    "power": 9.3,
+    "voltage": 242.8,
+    "current": 0.049
+  },
+  {
+    "timestamp": "2025-11-13 19:36:17",
+    "power": 8.8,
+    "voltage": 242.8,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 19:38:17",
+    "power": 8.9,
+    "voltage": 242.8,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-13 19:40:17",
+    "power": 8.8,
+    "voltage": 242.8,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 19:42:17",
+    "power": 8.5,
+    "voltage": 243.7,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 19:44:18",
+    "power": 8.3,
+    "voltage": 242.8,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 19:47:03",
+    "power": 8.7,
+    "voltage": 242.8,
+    "current": 0.049
+  },
+  {
+    "timestamp": "2025-11-13 19:49:03",
+    "power": 8.7,
+    "voltage": 242.8,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-13 19:51:03",
+    "power": 8.9,
+    "voltage": 240.9,
+    "current": 0.049
+  },
+  {
+    "timestamp": "2025-11-13 19:53:07",
+    "power": 8.6,
+    "voltage": 240.4,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 19:55:08",
+    "power": 8.5,
+    "voltage": 239.0,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 19:57:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 19:59:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:02:33",
+    "power": 117.2,
+    "voltage": 240.0,
+    "current": 0.844
+  },
+  {
+    "timestamp": "2025-11-13 20:04:38",
+    "power": 115.6,
+    "voltage": 240.0,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-13 20:06:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:08:44",
+    "power": 114.8,
+    "voltage": 240.4,
+    "current": 0.841
+  },
+  {
+    "timestamp": "2025-11-13 20:10:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:13:00",
+    "power": 114.2,
+    "voltage": 240.9,
+    "current": 0.84
+  },
+  {
+    "timestamp": "2025-11-13 20:15:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:17:07",
+    "power": 113.9,
+    "voltage": 242.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-13 20:19:08",
+    "power": 114.3,
+    "voltage": 242.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-13 20:21:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:23:33",
+    "power": 114.1,
+    "voltage": 243.2,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-13 20:25:37",
+    "power": 113.3,
+    "voltage": 243.2,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-13 20:27:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:29:43",
+    "power": 113.1,
+    "voltage": 243.7,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-13 20:31:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:33:52",
+    "power": 113.6,
+    "voltage": 243.2,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-13 20:36:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:38:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:40:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:42:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:44:25",
+    "power": 113.9,
+    "voltage": 242.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-13 20:46:48",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:48:53",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:50:54",
+    "power": 112.5,
+    "voltage": 242.8,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-13 20:53:13",
+    "power": 109.2,
+    "voltage": 238.1,
+    "current": 0.821
+  },
+  {
+    "timestamp": "2025-11-13 20:55:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:57:39",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 20:59:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:01:42",
+    "power": 107.3,
+    "voltage": 237.2,
+    "current": 0.813
+  },
+  {
+    "timestamp": "2025-11-13 21:03:43",
+    "power": 107.9,
+    "voltage": 236.7,
+    "current": 0.814
+  },
+  {
+    "timestamp": "2025-11-13 21:05:47",
+    "power": 107.6,
+    "voltage": 236.7,
+    "current": 0.815
+  },
+  {
+    "timestamp": "2025-11-13 21:07:48",
+    "power": 106.7,
+    "voltage": 236.7,
+    "current": 0.811
+  },
+  {
+    "timestamp": "2025-11-13 21:09:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:12:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:14:26",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:16:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:18:55",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:21:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:23:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:25:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:27:57",
+    "power": 111.4,
+    "voltage": 237.2,
+    "current": 0.871
+  },
+  {
+    "timestamp": "2025-11-13 21:29:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:32:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:34:15",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:36:16",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:38:16",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:40:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:42:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:44:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:47:02",
+    "power": 107.5,
+    "voltage": 238.1,
+    "current": 0.815
+  },
+  {
+    "timestamp": "2025-11-13 21:50:55",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.815
+  },
+  {
+    "timestamp": "2025-11-13 21:53:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:56:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 21:58:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:01:33",
+    "power": 107.8,
+    "voltage": 239.0,
+    "current": 0.815
+  },
+  {
+    "timestamp": "2025-11-13 22:03:33",
+    "power": 108.2,
+    "voltage": 239.0,
+    "current": 0.817
+  },
+  {
+    "timestamp": "2025-11-13 22:05:33",
+    "power": 107.8,
+    "voltage": 239.0,
+    "current": 0.816
+  },
+  {
+    "timestamp": "2025-11-13 22:08:32",
+    "power": 107.4,
+    "voltage": 239.0,
+    "current": 0.813
+  },
+  {
+    "timestamp": "2025-11-13 22:10:33",
+    "power": 106.9,
+    "voltage": 238.1,
+    "current": 0.812
+  },
+  {
+    "timestamp": "2025-11-13 22:12:33",
+    "power": 7.9,
+    "voltage": 238.6,
+    "current": 0.045
+  },
+  {
+    "timestamp": "2025-11-13 22:15:21",
+    "power": 8.4,
+    "voltage": 238.6,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-13 22:17:32",
+    "power": 8.1,
+    "voltage": 239.0,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 22:19:32",
+    "power": 8.3,
+    "voltage": 239.0,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-13 22:21:33",
+    "power": 8.6,
+    "voltage": 239.0,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 22:24:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:27:02",
+    "power": 8.5,
+    "voltage": 239.5,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-13 22:29:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:31:46",
+    "power": 8.8,
+    "voltage": 239.0,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-13 22:33:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:36:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:38:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:41:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:43:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:45:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:47:39",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:49:39",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:51:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:53:44",
+    "power": 113.1,
+    "voltage": 237.7,
+    "current": 0.83
+  },
+  {
+    "timestamp": "2025-11-13 22:56:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 22:58:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:00:23",
+    "power": 111.7,
+    "voltage": 237.7,
+    "current": 0.829
+  },
+  {
+    "timestamp": "2025-11-13 23:02:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:04:30",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:06:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:09:00",
+    "power": 111.1,
+    "voltage": 237.7,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-13 23:11:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:13:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-13 23:15:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 00:23:35",
+    "power": 105.6,
+    "voltage": 236.7,
+    "current": 0.81
+  },
+  {
+    "timestamp": "2025-11-14 00:29:48",
+    "power": 106.3,
+    "voltage": 237.2,
+    "current": 0.812
+  },
+  {
+    "timestamp": "2025-11-14 00:32:37",
+    "power": 8.7,
+    "voltage": 237.2,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-14 00:34:46",
+    "power": 8.8,
+    "voltage": 237.7,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 00:36:47",
+    "power": 8.8,
+    "voltage": 237.7,
+    "current": 0.049
+  },
+  {
+    "timestamp": "2025-11-14 00:39:31",
+    "power": 8.8,
+    "voltage": 238.6,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-14 00:41:31",
+    "power": 8.5,
+    "voltage": 238.6,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-14 00:43:31",
+    "power": 8.5,
+    "voltage": 238.6,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 00:45:31",
+    "power": 8.5,
+    "voltage": 238.1,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 00:48:01",
+    "power": 8.2,
+    "voltage": 238.6,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 00:50:32",
+    "power": 8.4,
+    "voltage": 238.6,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-14 00:53:31",
+    "power": 8.1,
+    "voltage": 237.7,
+    "current": 0.045
+  },
+  {
+    "timestamp": "2025-11-14 00:55:31",
+    "power": 8.5,
+    "voltage": 238.6,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 00:57:31",
+    "power": 8.5,
+    "voltage": 239.0,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 00:59:31",
+    "power": 8.5,
+    "voltage": 239.0,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 01:01:31",
+    "power": 8.3,
+    "voltage": 239.0,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 01:03:35",
+    "power": 121.3,
+    "voltage": 239.0,
+    "current": 0.841
+  },
+  {
+    "timestamp": "2025-11-14 01:05:35",
+    "power": 115.6,
+    "voltage": 239.5,
+    "current": 0.835
+  },
+  {
+    "timestamp": "2025-11-14 01:07:36",
+    "power": 113.9,
+    "voltage": 238.6,
+    "current": 0.836
+  },
+  {
+    "timestamp": "2025-11-14 01:09:44",
+    "power": 113.2,
+    "voltage": 238.6,
+    "current": 0.837
+  },
+  {
+    "timestamp": "2025-11-14 01:11:45",
+    "power": 113.0,
+    "voltage": 238.1,
+    "current": 0.834
+  },
+  {
+    "timestamp": "2025-11-14 01:13:45",
+    "power": 112.5,
+    "voltage": 238.6,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 01:15:45",
+    "power": 113.3,
+    "voltage": 238.6,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 01:17:46",
+    "power": 110.3,
+    "voltage": 235.8,
+    "current": 0.818
+  },
+  {
+    "timestamp": "2025-11-14 01:20:31",
+    "power": 110.5,
+    "voltage": 236.3,
+    "current": 0.818
+  },
+  {
+    "timestamp": "2025-11-14 01:22:31",
+    "power": 110.2,
+    "voltage": 236.3,
+    "current": 0.816
+  },
+  {
+    "timestamp": "2025-11-14 01:24:31",
+    "power": 110.9,
+    "voltage": 237.2,
+    "current": 0.816
+  },
+  {
+    "timestamp": "2025-11-14 01:26:31",
+    "power": 110.8,
+    "voltage": 236.3,
+    "current": 0.819
+  },
+  {
+    "timestamp": "2025-11-14 01:28:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:30:56",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:33:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:35:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:37:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:39:48",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:42:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:44:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:46:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:48:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:51:25",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:53:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:55:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 01:57:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:00:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:02:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:04:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:06:21",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:08:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:10:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:12:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:14:58",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:17:04",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:19:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:21:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:23:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:25:39",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:27:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:29:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:31:56",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:34:17",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:36:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:38:20",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:40:20",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:42:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:44:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:46:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:48:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:50:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:53:14",
+    "power": 8.6,
+    "voltage": 241.8,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 02:55:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:57:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 02:59:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:01:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:04:07",
+    "power": 123.8,
+    "voltage": 0.0,
+    "current": 0.867
+  },
+  {
+    "timestamp": "2025-11-14 03:06:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:08:15",
+    "power": 116.5,
+    "voltage": 242.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 03:10:19",
+    "power": 115.1,
+    "voltage": 242.3,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 03:12:25",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:14:26",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:16:30",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:18:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 03:20:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:22:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:25:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:27:04",
+    "power": 113.2,
+    "voltage": 242.3,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 03:29:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:31:06",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:33:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:35:26",
+    "power": 112.2,
+    "voltage": 243.2,
+    "current": 0.848
+  },
+  {
+    "timestamp": "2025-11-14 03:37:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:39:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:41:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:43:48",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:45:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:47:53",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:50:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:52:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:54:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:56:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 03:58:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:00:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:02:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:05:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:07:19",
+    "power": 110.7,
+    "voltage": 242.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 04:09:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:11:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:13:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:15:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:17:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:19:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:21:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:23:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:25:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:27:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:29:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:31:55",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:33:59",
+    "power": 8.4,
+    "voltage": 243.7,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 04:35:59",
+    "power": 9.0,
+    "voltage": 243.7,
+    "current": 0.048
+  },
+  {
+    "timestamp": "2025-11-14 04:38:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:40:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:42:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:44:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:46:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:48:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:50:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:52:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:54:50",
+    "power": 8.7,
+    "voltage": 243.7,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 04:56:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 04:58:58",
+    "power": 8.4,
+    "voltage": 243.2,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 05:01:00",
+    "power": 8.7,
+    "voltage": 243.2,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 05:03:00",
+    "power": 8.5,
+    "voltage": 243.7,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 05:05:00",
+    "power": 8.9,
+    "voltage": 244.7,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 05:07:00",
+    "power": 8.8,
+    "voltage": 244.2,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 05:09:01",
+    "power": 8.8,
+    "voltage": 243.2,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 05:11:05",
+    "power": 120.0,
+    "voltage": 243.2,
+    "current": 0.87
+  },
+  {
+    "timestamp": "2025-11-14 05:13:05",
+    "power": 122.2,
+    "voltage": 243.2,
+    "current": 0.869
+  },
+  {
+    "timestamp": "2025-11-14 05:15:05",
+    "power": 116.9,
+    "voltage": 242.8,
+    "current": 0.867
+  },
+  {
+    "timestamp": "2025-11-14 05:17:05",
+    "power": 115.0,
+    "voltage": 242.8,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 05:19:05",
+    "power": 114.8,
+    "voltage": 242.8,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 05:21:05",
+    "power": 113.8,
+    "voltage": 242.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 05:23:05",
+    "power": 114.3,
+    "voltage": 242.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 05:25:05",
+    "power": 113.5,
+    "voltage": 243.7,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 05:27:05",
+    "power": 113.1,
+    "voltage": 242.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 05:29:05",
+    "power": 113.5,
+    "voltage": 242.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 05:31:05",
+    "power": 112.7,
+    "voltage": 242.8,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 05:33:05",
+    "power": 113.3,
+    "voltage": 244.2,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 05:35:05",
+    "power": 112.8,
+    "voltage": 244.2,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 05:37:05",
+    "power": 112.9,
+    "voltage": 243.7,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 05:39:05",
+    "power": 112.0,
+    "voltage": 244.2,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 05:41:05",
+    "power": 112.1,
+    "voltage": 243.7,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 05:43:05",
+    "power": 111.7,
+    "voltage": 243.2,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 05:45:05",
+    "power": 111.8,
+    "voltage": 244.7,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 05:47:05",
+    "power": 111.4,
+    "voltage": 244.2,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 05:49:05",
+    "power": 111.3,
+    "voltage": 244.2,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 05:51:05",
+    "power": 111.3,
+    "voltage": 243.7,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 05:53:05",
+    "power": 111.2,
+    "voltage": 244.2,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 05:55:05",
+    "power": 111.9,
+    "voltage": 245.2,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 05:57:05",
+    "power": 110.6,
+    "voltage": 244.7,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 05:59:05",
+    "power": 110.5,
+    "voltage": 244.2,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 06:01:05",
+    "power": 109.8,
+    "voltage": 243.2,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-14 06:03:05",
+    "power": 109.8,
+    "voltage": 244.2,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-14 06:05:05",
+    "power": 109.3,
+    "voltage": 243.7,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-14 06:07:05",
+    "power": 109.2,
+    "voltage": 244.2,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-14 06:09:05",
+    "power": 110.1,
+    "voltage": 243.7,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-14 06:11:05",
+    "power": 109.5,
+    "voltage": 244.7,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 06:13:05",
+    "power": 109.0,
+    "voltage": 243.2,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-14 06:15:05",
+    "power": 8.5,
+    "voltage": 243.7,
+    "current": 0.046
+  },
+  {
+    "timestamp": "2025-11-14 06:17:05",
+    "power": 8.9,
+    "voltage": 245.7,
+    "current": 0.047
+  },
+  {
+    "timestamp": "2025-11-14 06:19:05",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:21:05",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:23:05",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:25:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:27:05",
+    "power": 0.0,
+    "voltage": 243.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:29:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:31:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:33:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:35:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:37:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:39:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:41:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:43:05",
+    "power": 0.0,
+    "voltage": 241.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:45:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:47:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:49:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:51:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:53:05",
+    "power": 0.0,
+    "voltage": 243.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:55:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:57:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 06:59:05",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:01:05",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:03:05",
+    "power": 0.0,
+    "voltage": 240.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:05:05",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:07:05",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:09:05",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:11:05",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:13:05",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:15:05",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:17:05",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:19:05",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:21:05",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:23:05",
+    "power": 0.0,
+    "voltage": 241.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:25:06",
+    "power": 0.0,
+    "voltage": 241.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:27:10",
+    "power": 0.0,
+    "voltage": 240.9,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:29:10",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:31:10",
+    "power": 0.0,
+    "voltage": 241.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:33:10",
+    "power": 0.0,
+    "voltage": 241.4,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:35:10",
+    "power": 0.0,
+    "voltage": 241.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:37:10",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:39:10",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:41:10",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:43:10",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:45:10",
+    "power": 0.0,
+    "voltage": 245.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:47:10",
+    "power": 0.0,
+    "voltage": 245.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:49:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:51:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:53:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:55:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:57:10",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 07:59:10",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:01:10",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:03:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:05:10",
+    "power": 0.0,
+    "voltage": 245.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:07:19",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:09:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:11:20",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:13:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:15:20",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:17:20",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:19:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:21:20",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:23:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:25:20",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:27:20",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:29:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:31:20",
+    "power": 0.0,
+    "voltage": 243.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:33:20",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:35:20",
+    "power": 0.0,
+    "voltage": 243.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:37:20",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:39:20",
+    "power": 0.0,
+    "voltage": 242.8,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:41:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:43:20",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:45:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:47:25",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:49:25",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:51:55",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:53:55",
+    "power": 0.0,
+    "voltage": 244.7,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:55:55",
+    "power": 0.0,
+    "voltage": 244.2,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 08:57:55",
+    "power": 6.2,
+    "voltage": 244.7,
+    "current": 0.03
+  },
+  {
+    "timestamp": "2025-11-14 08:59:56",
+    "power": 172.6,
+    "voltage": 242.8,
+    "current": 0.993
+  },
+  {
+    "timestamp": "2025-11-14 09:02:01",
+    "power": 152.6,
+    "voltage": 242.8,
+    "current": 0.944
+  },
+  {
+    "timestamp": "2025-11-14 09:04:10",
+    "power": 150.9,
+    "voltage": 242.8,
+    "current": 0.938
+  },
+  {
+    "timestamp": "2025-11-14 09:06:18",
+    "power": 152.0,
+    "voltage": 243.7,
+    "current": 0.938
+  },
+  {
+    "timestamp": "2025-11-14 09:08:21",
+    "power": 151.2,
+    "voltage": 243.7,
+    "current": 0.934
+  },
+  {
+    "timestamp": "2025-11-14 09:10:21",
+    "power": 150.5,
+    "voltage": 243.2,
+    "current": 0.938
+  },
+  {
+    "timestamp": "2025-11-14 09:12:25",
+    "power": 151.2,
+    "voltage": 242.8,
+    "current": 0.939
+  },
+  {
+    "timestamp": "2025-11-14 09:14:25",
+    "power": 149.8,
+    "voltage": 244.2,
+    "current": 0.93
+  },
+  {
+    "timestamp": "2025-11-14 09:16:25",
+    "power": 148.5,
+    "voltage": 243.7,
+    "current": 0.928
+  },
+  {
+    "timestamp": "2025-11-14 09:18:25",
+    "power": 148.3,
+    "voltage": 242.8,
+    "current": 0.926
+  },
+  {
+    "timestamp": "2025-11-14 09:27:14",
+    "power": 144.1,
+    "voltage": 242.3,
+    "current": 0.916
+  },
+  {
+    "timestamp": "2025-11-14 09:29:18",
+    "power": 143.3,
+    "voltage": 242.3,
+    "current": 0.911
+  },
+  {
+    "timestamp": "2025-11-14 09:31:34",
+    "power": 142.6,
+    "voltage": 241.4,
+    "current": 0.907
+  },
+  {
+    "timestamp": "2025-11-14 09:33:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 09:36:47",
+    "power": 139.7,
+    "voltage": 241.8,
+    "current": 0.899
+  },
+  {
+    "timestamp": "2025-11-14 09:39:32",
+    "power": 138.5,
+    "voltage": 241.4,
+    "current": 0.896
+  },
+  {
+    "timestamp": "2025-11-14 09:41:35",
+    "power": 138.3,
+    "voltage": 242.8,
+    "current": 0.895
+  },
+  {
+    "timestamp": "2025-11-14 09:44:32",
+    "power": 136.5,
+    "voltage": 242.3,
+    "current": 0.891
+  },
+  {
+    "timestamp": "2025-11-14 09:46:33",
+    "power": 135.1,
+    "voltage": 241.8,
+    "current": 0.886
+  },
+  {
+    "timestamp": "2025-11-14 09:48:33",
+    "power": 134.7,
+    "voltage": 241.8,
+    "current": 0.884
+  },
+  {
+    "timestamp": "2025-11-14 09:50:42",
+    "power": 134.0,
+    "voltage": 240.9,
+    "current": 0.885
+  },
+  {
+    "timestamp": "2025-11-14 09:53:32",
+    "power": 133.5,
+    "voltage": 241.4,
+    "current": 0.879
+  },
+  {
+    "timestamp": "2025-11-14 09:55:33",
+    "power": 132.3,
+    "voltage": 240.4,
+    "current": 0.878
+  },
+  {
+    "timestamp": "2025-11-14 09:58:45",
+    "power": 132.5,
+    "voltage": 239.5,
+    "current": 0.878
+  },
+  {
+    "timestamp": "2025-11-14 10:01:32",
+    "power": 131.3,
+    "voltage": 240.4,
+    "current": 0.872
+  },
+  {
+    "timestamp": "2025-11-14 10:03:32",
+    "power": 131.3,
+    "voltage": 240.0,
+    "current": 0.873
+  },
+  {
+    "timestamp": "2025-11-14 10:05:32",
+    "power": 131.1,
+    "voltage": 239.5,
+    "current": 0.869
+  },
+  {
+    "timestamp": "2025-11-14 10:07:33",
+    "power": 130.1,
+    "voltage": 239.0,
+    "current": 0.869
+  },
+  {
+    "timestamp": "2025-11-14 10:10:37",
+    "power": 129.9,
+    "voltage": 239.5,
+    "current": 0.87
+  },
+  {
+    "timestamp": "2025-11-14 10:13:00",
+    "power": 129.9,
+    "voltage": 240.0,
+    "current": 0.868
+  },
+  {
+    "timestamp": "2025-11-14 10:15:04",
+    "power": 130.0,
+    "voltage": 239.0,
+    "current": 0.868
+  },
+  {
+    "timestamp": "2025-11-14 10:17:32",
+    "power": 130.7,
+    "voltage": 240.4,
+    "current": 0.869
+  },
+  {
+    "timestamp": "2025-11-14 10:20:00",
+    "power": 128.7,
+    "voltage": 239.0,
+    "current": 0.863
+  },
+  {
+    "timestamp": "2025-11-14 10:22:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 10:25:32",
+    "power": 128.6,
+    "voltage": 239.5,
+    "current": 0.867
+  },
+  {
+    "timestamp": "2025-11-14 10:27:32",
+    "power": 127.9,
+    "voltage": 239.5,
+    "current": 0.867
+  },
+  {
+    "timestamp": "2025-11-14 10:29:32",
+    "power": 128.2,
+    "voltage": 240.4,
+    "current": 0.866
+  },
+  {
+    "timestamp": "2025-11-14 10:31:32",
+    "power": 127.5,
+    "voltage": 239.0,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 10:33:32",
+    "power": 127.5,
+    "voltage": 239.5,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 10:35:32",
+    "power": 126.7,
+    "voltage": 239.5,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 10:37:32",
+    "power": 126.9,
+    "voltage": 239.5,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 10:39:32",
+    "power": 126.8,
+    "voltage": 239.0,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 10:41:32",
+    "power": 127.2,
+    "voltage": 238.6,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 10:43:33",
+    "power": 127.4,
+    "voltage": 239.0,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 10:45:47",
+    "power": 128.0,
+    "voltage": 239.0,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 10:48:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 10:51:32",
+    "power": 127.1,
+    "voltage": 239.0,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 10:53:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 10:55:43",
+    "power": 127.5,
+    "voltage": 239.0,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 10:57:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:00:01",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:02:12",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:04:12",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:06:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:08:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:11:11",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:13:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:15:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:17:21",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:19:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:21:30",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:23:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:26:32",
+    "power": 123.6,
+    "voltage": 236.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-14 11:28:45",
+    "power": 123.7,
+    "voltage": 237.2,
+    "current": 0.924
+  },
+  {
+    "timestamp": "2025-11-14 11:30:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:33:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:35:46",
+    "power": 124.0,
+    "voltage": 236.7,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 11:39:00",
+    "power": 123.2,
+    "voltage": 236.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-14 11:41:39",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:44:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:48:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 11:51:01",
+    "power": 126.4,
+    "voltage": 235.4,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 11:53:32",
+    "power": 121.6,
+    "voltage": 235.8,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 11:55:32",
+    "power": 121.3,
+    "voltage": 235.0,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 11:57:32",
+    "power": 123.1,
+    "voltage": 235.4,
+    "current": 0.834
+  },
+  {
+    "timestamp": "2025-11-14 11:59:32",
+    "power": 122.6,
+    "voltage": 235.0,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 12:01:42",
+    "power": 122.5,
+    "voltage": 234.5,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 12:03:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 12:05:47",
+    "power": 121.2,
+    "voltage": 235.0,
+    "current": 0.829
+  },
+  {
+    "timestamp": "2025-11-14 12:07:52",
+    "power": 121.5,
+    "voltage": 234.1,
+    "current": 0.829
+  },
+  {
+    "timestamp": "2025-11-14 12:09:57",
+    "power": 120.7,
+    "voltage": 233.2,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-14 12:11:57",
+    "power": 121.3,
+    "voltage": 233.2,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-14 12:13:57",
+    "power": 120.7,
+    "voltage": 233.2,
+    "current": 0.822
+  },
+  {
+    "timestamp": "2025-11-14 12:15:57",
+    "power": 121.5,
+    "voltage": 233.2,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-14 12:17:57",
+    "power": 120.4,
+    "voltage": 233.2,
+    "current": 0.827
+  },
+  {
+    "timestamp": "2025-11-14 12:20:32",
+    "power": 120.1,
+    "voltage": 233.2,
+    "current": 0.829
+  },
+  {
+    "timestamp": "2025-11-14 12:23:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 12:26:00",
+    "power": 120.0,
+    "voltage": 232.7,
+    "current": 0.828
+  },
+  {
+    "timestamp": "2025-11-14 12:35:16",
+    "power": 120.4,
+    "voltage": 232.3,
+    "current": 0.817
+  },
+  {
+    "timestamp": "2025-11-14 12:37:18",
+    "power": 119.0,
+    "voltage": 231.0,
+    "current": 0.817
+  },
+  {
+    "timestamp": "2025-11-14 12:39:32",
+    "power": 120.6,
+    "voltage": 231.4,
+    "current": 0.822
+  },
+  {
+    "timestamp": "2025-11-14 12:42:01",
+    "power": 121.0,
+    "voltage": 231.9,
+    "current": 0.821
+  },
+  {
+    "timestamp": "2025-11-14 12:45:21",
+    "power": 119.4,
+    "voltage": 231.4,
+    "current": 0.819
+  },
+  {
+    "timestamp": "2025-11-14 12:48:15",
+    "power": 119.8,
+    "voltage": 230.2,
+    "current": 0.818
+  },
+  {
+    "timestamp": "2025-11-14 12:52:00",
+    "power": 120.5,
+    "voltage": 230.6,
+    "current": 0.813
+  },
+  {
+    "timestamp": "2025-11-14 12:54:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 12:56:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 12:58:59",
+    "power": 121.3,
+    "voltage": 232.7,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 13:01:23",
+    "power": 119.4,
+    "voltage": 232.7,
+    "current": 0.813
+  },
+  {
+    "timestamp": "2025-11-14 13:03:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 13:05:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 13:59:02",
+    "power": 120.6,
+    "voltage": 239.0,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-14 14:15:56",
+    "power": 119.2,
+    "voltage": 238.1,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 14:18:44",
+    "power": 120.0,
+    "voltage": 238.1,
+    "current": 0.836
+  },
+  {
+    "timestamp": "2025-11-14 14:21:55",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:24:45",
+    "power": 119.8,
+    "voltage": 238.6,
+    "current": 0.835
+  },
+  {
+    "timestamp": "2025-11-14 14:27:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:30:32",
+    "power": 120.2,
+    "voltage": 238.6,
+    "current": 0.837
+  },
+  {
+    "timestamp": "2025-11-14 14:32:32",
+    "power": 120.5,
+    "voltage": 239.0,
+    "current": 0.84
+  },
+  {
+    "timestamp": "2025-11-14 14:34:32",
+    "power": 120.2,
+    "voltage": 239.5,
+    "current": 0.839
+  },
+  {
+    "timestamp": "2025-11-14 14:36:53",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:39:32",
+    "power": 119.7,
+    "voltage": 239.0,
+    "current": 0.841
+  },
+  {
+    "timestamp": "2025-11-14 14:41:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:45:41",
+    "power": 120.3,
+    "voltage": 239.0,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 14:48:08",
+    "power": 120.5,
+    "voltage": 237.7,
+    "current": 0.84
+  },
+  {
+    "timestamp": "2025-11-14 14:50:10",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:52:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:54:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:56:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 14:58:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:01:33",
+    "power": 121.5,
+    "voltage": 240.4,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 15:03:34",
+    "power": 120.0,
+    "voltage": 240.0,
+    "current": 0.845
+  },
+  {
+    "timestamp": "2025-11-14 15:05:34",
+    "power": 119.7,
+    "voltage": 240.0,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-14 15:07:34",
+    "power": 117.6,
+    "voltage": 237.7,
+    "current": 0.829
+  },
+  {
+    "timestamp": "2025-11-14 15:09:34",
+    "power": 119.3,
+    "voltage": 238.6,
+    "current": 0.836
+  },
+  {
+    "timestamp": "2025-11-14 15:11:34",
+    "power": 118.9,
+    "voltage": 238.6,
+    "current": 0.837
+  },
+  {
+    "timestamp": "2025-11-14 15:13:35",
+    "power": 117.7,
+    "voltage": 238.6,
+    "current": 0.832
+  },
+  {
+    "timestamp": "2025-11-14 15:15:39",
+    "power": 118.9,
+    "voltage": 238.6,
+    "current": 0.837
+  },
+  {
+    "timestamp": "2025-11-14 15:17:39",
+    "power": 119.2,
+    "voltage": 239.0,
+    "current": 0.842
+  },
+  {
+    "timestamp": "2025-11-14 15:19:39",
+    "power": 119.7,
+    "voltage": 241.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 15:21:39",
+    "power": 120.5,
+    "voltage": 241.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 15:23:40",
+    "power": 119.4,
+    "voltage": 241.4,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 15:25:51",
+    "power": 120.9,
+    "voltage": 241.4,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 15:27:54",
+    "power": 119.5,
+    "voltage": 241.8,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 15:29:54",
+    "power": 120.9,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 15:32:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:34:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:36:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:38:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:40:59",
+    "power": 120.3,
+    "voltage": 241.4,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 15:42:59",
+    "power": 120.3,
+    "voltage": 240.9,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 15:45:04",
+    "power": 119.6,
+    "voltage": 241.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 15:48:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 15:50:19",
+    "power": 119.6,
+    "voltage": 241.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 15:52:19",
+    "power": 119.9,
+    "voltage": 242.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 15:54:19",
+    "power": 120.4,
+    "voltage": 241.4,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 15:56:19",
+    "power": 119.5,
+    "voltage": 240.9,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 15:58:19",
+    "power": 119.5,
+    "voltage": 240.9,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 16:00:19",
+    "power": 120.0,
+    "voltage": 241.4,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 16:02:19",
+    "power": 119.4,
+    "voltage": 240.9,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 16:04:25",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:06:25",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:08:38",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:10:38",
+    "power": 119.3,
+    "voltage": 241.4,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 16:13:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:15:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:17:10",
+    "power": 119.4,
+    "voltage": 242.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 16:19:14",
+    "power": 120.1,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 16:21:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 16:23:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:25:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:27:19",
+    "power": 119.7,
+    "voltage": 241.4,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:29:19",
+    "power": 119.1,
+    "voltage": 241.4,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:31:19",
+    "power": 119.6,
+    "voltage": 241.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:33:20",
+    "power": 119.7,
+    "voltage": 240.9,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 16:35:24",
+    "power": 119.5,
+    "voltage": 242.3,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:38:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:40:09",
+    "power": 118.4,
+    "voltage": 240.9,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:42:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:44:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:46:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 16:48:40",
+    "power": 119.7,
+    "voltage": 242.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 16:50:40",
+    "power": 118.4,
+    "voltage": 242.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 16:52:40",
+    "power": 119.0,
+    "voltage": 242.3,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 16:56:03",
+    "power": 119.5,
+    "voltage": 240.9,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 16:58:04",
+    "power": 118.5,
+    "voltage": 240.9,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 17:00:32",
+    "power": 118.8,
+    "voltage": 242.8,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 17:02:32",
+    "power": 118.5,
+    "voltage": 242.3,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 17:05:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 17:08:53",
+    "power": 119.3,
+    "voltage": 242.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 17:11:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 17:13:12",
+    "power": 120.1,
+    "voltage": 243.2,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 17:15:35",
+    "power": 119.4,
+    "voltage": 242.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 17:18:32",
+    "power": 119.6,
+    "voltage": 242.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 17:20:32",
+    "power": 118.8,
+    "voltage": 241.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 17:22:32",
+    "power": 119.5,
+    "voltage": 241.8,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 17:24:32",
+    "power": 119.9,
+    "voltage": 242.8,
+    "current": 0.86
+  },
+  {
+    "timestamp": "2025-11-14 17:26:32",
+    "power": 120.2,
+    "voltage": 242.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 17:28:34",
+    "power": 119.3,
+    "voltage": 242.3,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 17:30:34",
+    "power": 120.4,
+    "voltage": 242.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 17:33:33",
+    "power": 119.5,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 17:36:32",
+    "power": 120.0,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 17:38:32",
+    "power": 120.3,
+    "voltage": 241.8,
+    "current": 0.857
+  },
+  {
+    "timestamp": "2025-11-14 17:40:55",
+    "power": 119.1,
+    "voltage": 241.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 17:44:08",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 17:46:32",
+    "power": 119.8,
+    "voltage": 241.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 17:48:32",
+    "power": 118.8,
+    "voltage": 241.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 17:50:33",
+    "power": 118.9,
+    "voltage": 241.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 17:52:33",
+    "power": 119.2,
+    "voltage": 241.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 17:55:27",
+    "power": 119.1,
+    "voltage": 241.8,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 17:57:32",
+    "power": 118.4,
+    "voltage": 242.3,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 17:59:33",
+    "power": 119.0,
+    "voltage": 241.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 18:02:32",
+    "power": 119.7,
+    "voltage": 242.8,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 18:04:32",
+    "power": 119.9,
+    "voltage": 242.8,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 18:06:47",
+    "power": 119.5,
+    "voltage": 242.8,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 18:10:13",
+    "power": 120.1,
+    "voltage": 242.8,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 18:12:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:15:38",
+    "power": 119.3,
+    "voltage": 242.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 18:20:17",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:22:33",
+    "power": 118.8,
+    "voltage": 242.3,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 18:24:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:28:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:31:32",
+    "power": 119.3,
+    "voltage": 242.3,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 18:33:36",
+    "power": 122.7,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 18:35:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:37:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 18:40:34",
+    "power": 123.3,
+    "voltage": 242.8,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 18:42:35",
+    "power": 122.7,
+    "voltage": 242.8,
+    "current": 0.859
+  },
+  {
+    "timestamp": "2025-11-14 18:45:38",
+    "power": 122.1,
+    "voltage": 242.8,
+    "current": 0.858
+  },
+  {
+    "timestamp": "2025-11-14 18:48:32",
+    "power": 121.5,
+    "voltage": 242.3,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 18:50:32",
+    "power": 120.9,
+    "voltage": 241.4,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-14 18:52:32",
+    "power": 119.9,
+    "voltage": 241.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 18:54:34",
+    "power": 120.9,
+    "voltage": 241.4,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 18:57:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:00:33",
+    "power": 120.0,
+    "voltage": 241.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 19:02:34",
+    "power": 121.0,
+    "voltage": 242.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 19:04:42",
+    "power": 119.8,
+    "voltage": 242.3,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 19:07:05",
+    "power": 119.5,
+    "voltage": 242.3,
+    "current": 0.856
+  },
+  {
+    "timestamp": "2025-11-14 19:09:47",
+    "power": 119.1,
+    "voltage": 242.3,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 19:12:34",
+    "power": 119.3,
+    "voltage": 241.8,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-14 19:16:10",
+    "power": 118.7,
+    "voltage": 241.8,
+    "current": 0.848
+  },
+  {
+    "timestamp": "2025-11-14 19:19:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:21:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:23:56",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:26:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:28:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:30:18",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:32:32",
+    "power": 117.8,
+    "voltage": 242.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 19:34:32",
+    "power": 118.5,
+    "voltage": 242.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 19:36:35",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:38:45",
+    "power": 118.5,
+    "voltage": 242.8,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 19:41:32",
+    "power": 118.0,
+    "voltage": 242.3,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 19:43:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:47:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:50:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 19:53:18",
+    "power": 117.9,
+    "voltage": 241.4,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 19:55:19",
+    "power": 118.0,
+    "voltage": 241.8,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 19:57:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:00:03",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:02:04",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:04:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:06:05",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:08:05",
+    "power": 119.9,
+    "voltage": 241.4,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-14 20:10:05",
+    "power": 119.9,
+    "voltage": 241.8,
+    "current": 0.854
+  },
+  {
+    "timestamp": "2025-11-14 20:12:30",
+    "power": 120.3,
+    "voltage": 241.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-14 20:14:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:16:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:18:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:20:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:22:50",
+    "power": 119.6,
+    "voltage": 241.4,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-14 20:25:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:27:15",
+    "power": 119.1,
+    "voltage": 241.4,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-14 20:29:15",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:31:16",
+    "power": 118.4,
+    "voltage": 241.4,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-14 20:33:17",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:35:17",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:38:12",
+    "power": 119.0,
+    "voltage": 241.4,
+    "current": 0.848
+  },
+  {
+    "timestamp": "2025-11-14 20:40:13",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:42:16",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:44:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:46:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:48:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:50:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:53:01",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:55:22",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:57:42",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 20:59:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:02:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:04:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:06:22",
+    "power": 117.0,
+    "voltage": 240.9,
+    "current": 0.845
+  },
+  {
+    "timestamp": "2025-11-14 21:08:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:10:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:12:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:15:01",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:17:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:19:24",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:21:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:23:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:26:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:28:19",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:30:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:32:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:34:52",
+    "power": 116.8,
+    "voltage": 241.4,
+    "current": 0.844
+  },
+  {
+    "timestamp": "2025-11-14 21:36:53",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:38:59",
+    "power": 116.6,
+    "voltage": 240.9,
+    "current": 0.845
+  },
+  {
+    "timestamp": "2025-11-14 21:40:59",
+    "power": 115.8,
+    "voltage": 240.9,
+    "current": 0.842
+  },
+  {
+    "timestamp": "2025-11-14 21:43:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:45:41",
+    "power": 117.1,
+    "voltage": 240.4,
+    "current": 0.89
+  },
+  {
+    "timestamp": "2025-11-14 21:47:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:49:44",
+    "power": 115.6,
+    "voltage": 240.4,
+    "current": 0.84
+  },
+  {
+    "timestamp": "2025-11-14 21:51:45",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:53:47",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:55:48",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 21:58:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:00:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:03:09",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:05:09",
+    "power": 116.6,
+    "voltage": 240.0,
+    "current": 0.839
+  },
+  {
+    "timestamp": "2025-11-14 22:07:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:09:44",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:11:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:13:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:15:51",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:18:04",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:20:16",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:22:21",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:24:21",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:26:23",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:28:27",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-14 22:30:29",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-15 00:39:56",
+    "power": 114.8,
+    "voltage": 242.3,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-15 00:42:14",
+    "power": 115.4,
+    "voltage": 242.3,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-15 00:44:33",
+    "power": 114.7,
+    "voltage": 242.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-15 00:46:33",
+    "power": 114.6,
+    "voltage": 242.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-15 00:48:34",
+    "power": 114.8,
+    "voltage": 242.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-15 00:50:34",
+    "power": 114.9,
+    "voltage": 242.3,
+    "current": 0.842
+  },
+  {
+    "timestamp": "2025-11-15 00:52:34",
+    "power": 114.5,
+    "voltage": 242.3,
+    "current": 0.843
+  },
+  {
+    "timestamp": "2025-11-15 00:54:34",
+    "power": 114.7,
+    "voltage": 241.8,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-15 00:56:34",
+    "power": 114.7,
+    "voltage": 241.8,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-15 00:59:34",
+    "power": 115.0,
+    "voltage": 242.8,
+    "current": 0.847
+  },
+  {
+    "timestamp": "2025-11-15 01:01:34",
+    "power": 115.0,
+    "voltage": 242.8,
+    "current": 0.846
+  },
+  {
+    "timestamp": "2025-11-15 01:03:34",
+    "power": 115.9,
+    "voltage": 242.8,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-15 01:05:35",
+    "power": 115.7,
+    "voltage": 242.8,
+    "current": 0.848
+  },
+  {
+    "timestamp": "2025-11-15 01:07:43",
+    "power": 115.4,
+    "voltage": 242.8,
+    "current": 0.849
+  },
+  {
+    "timestamp": "2025-11-15 01:09:46",
+    "power": 115.4,
+    "voltage": 242.8,
+    "current": 0.85
+  },
+  {
+    "timestamp": "2025-11-15 01:11:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-15 01:14:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-15 01:17:27",
+    "power": 115.6,
+    "voltage": 243.2,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-15 01:19:38",
+    "power": 116.3,
+    "voltage": 243.7,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-15 01:22:34",
+    "power": 116.3,
+    "voltage": 243.2,
+    "current": 0.853
+  },
+  {
+    "timestamp": "2025-11-15 01:24:37",
+    "power": 116.1,
+    "voltage": 243.2,
+    "current": 0.852
+  },
+  {
+    "timestamp": "2025-11-15 01:27:01",
+    "power": 115.5,
+    "voltage": 243.2,
+    "current": 0.855
+  },
+  {
+    "timestamp": "2025-11-15 01:29:34",
+    "power": 115.4,
+    "voltage": 242.8,
+    "current": 0.851
+  },
+  {
+    "timestamp": "2025-11-15 16:28:30",
+    "power": 103.9,
+    "voltage": 228.0,
+    "current": 0.774
+  },
+  {
+    "timestamp": "2025-11-15 16:30:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-15 16:33:10",
+    "power": 104.2,
+    "voltage": 228.9,
+    "current": 0.777
+  },
+  {
+    "timestamp": "2025-11-15 17:05:26",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-16 18:12:33",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-16 18:39:14",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:28:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:33:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:38:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:43:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:49:06",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:54:17",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 15:59:37",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:05:02",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:10:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:30:11",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:35:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:41:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:47:49",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:53:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 16:59:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:05:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:11:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:17:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:23:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:29:59",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:35:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 17:41:54",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:08:01",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:13:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:19:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:25:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:31:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:37:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:43:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:49:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 18:55:57",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-17 19:01:52",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 00:38:00",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:02:31",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:07:41",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:12:43",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:18:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:23:46",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:28:50",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:33:56",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:39:07",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:44:15",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:49:40",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 01:55:28",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 02:00:30",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 02:05:32",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 02:10:34",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  },
+  {
+    "timestamp": "2025-11-23 02:15:36",
+    "power": 0.0,
+    "voltage": 0.0,
+    "current": 0.0
+  }
+]

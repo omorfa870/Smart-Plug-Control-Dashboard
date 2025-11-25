@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set active_page = 'history' %}
-{% block title %}History — Power Usage Controller{% endblock %}
+{% block title %}{% if room_number %}Room {{ room_number }} — {% endif %}History — Power Usage Controller{% endblock %}
 
 {% block content %}
 <div class="dashboard">
@@ -10,14 +10,17 @@
         <div class="page-header-main">
             <div class="page-header-icon">📅</div>
             <div>
-                <h1 class="page-header-title">Energy History</h1>
+                <h1 class="page-header-title">
+                    {% if room_number %}Room {{ room_number }} - {% endif %}Energy History
+                </h1>
                 <p class="page-header-subtitle">
-                    Select a date to review detailed power, voltage and current trends for your device.
+                    Select a date to review detailed power, voltage and current trends 
+                    {% if room_number %}for Room {{ room_number }}{% else %}for your device{% endif %}.
                 </p>
             </div>
         </div>
 
-        <form method="GET" action="{{ url_for('history') }}" class="page-header-form">
+        <form method="GET" action="{% if room_id %}{{ url_for('room_history', room_id=room_id) }}{% else %}{{ url_for('history') }}{% endif %}" class="page-header-form">
             <div class="page-header-form-row">
                 <input
                     id="datepicker"
@@ -47,6 +50,11 @@
             <div class="stat-title">Total Consumption</div>
             <div class="stat-value">{{ "%.4f"|format(total_consumption) }}</div>
             <div class="stat-change">kWh</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-title">Total Cost</div>
+            <div class="stat-value" style="color: #10b981;">{{ "%.2f"|format(total_cost) }}</div>
+            <div class="stat-change">Taka (৳)</div>
         </div>
     </div>
     {% endif %}

@@ -26,19 +26,25 @@
             </div>
 
             <nav class="sidebar-nav">
+                <!-- New Building Dashboard Link -->
+                <a href="{{ url_for('building_dashboard') }}"
+                   class="sidebar-link {% if active_page == 'building' %}active{% endif %}">
+                    🏢 Building Dashboard
+                </a>
+
                 <a href="{{ url_for('dashboard') }}"
                    class="sidebar-link {% if active_page == 'dashboard' %}active{% endif %}">
-                    Dashboard
+                    📊 Room Dashboard
                 </a>
 
                 <a href="{{ url_for('history') }}"
                    class="sidebar-link {% if active_page == 'history' %}active{% endif %}">
-                    History
+                    📅 History
                 </a>
 
                 <a href="{{ url_for('manual') }}"
                    class="sidebar-link {% if active_page == 'manual' %}active{% endif %}">
-                    User Manual
+                    📖 User Manual
                 </a>
             </nav>
         </aside>

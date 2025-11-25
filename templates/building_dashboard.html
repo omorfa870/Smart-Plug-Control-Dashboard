@@ -1,0 +1,162 @@
+{% extends "base.html" %}
+{% set active_page = 'building' %}
+{% block title %}Building Dashboard — Power Usage Controller{% endblock %}
+
+{% block content %}
+<div class="building-dashboard">
+    <!-- Page header -->
+    <div class="page-header-card">
+        <div class="page-header-main">
+            <div class="page-header-icon">🏢</div>
+            <div>
+                <h1 class="page-header-title">FUB Building Energy Management</h1>
+                <p class="page-header-subtitle">
+                    Monitor energy consumption across all 30 rooms. Click any room for detailed analysis.
+                </p>
+            </div>
+        </div>
+        
+        <div class="building-stats">
+            <div class="building-stat">
+                <span class="stat-number">{{ total_rooms }}</span>
+                <span class="stat-label">Total Rooms</span>
+            </div>
+            <div class="building-stat">
+                <span class="stat-number">{{ online_rooms }}</span>
+                <span class="stat-label">Online</span>
+            </div>
+            <div class="building-stat">
+                <span class="stat-number">{{ standby_rooms }}</span>
+                <span class="stat-label">Standby</span>
+            </div>
+            <div class="building-stat">
+                <span class="stat-number">{{ offline_rooms }}</span>
+                <span class="stat-label">Offline</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rooms Grid -->
+    <div class="rooms-grid">
+        {% for room in rooms %}
+        <div class="room-card {{ room.status }}">
+            <div class="room-status-indicator status-{{ room.status }}"></div>
+            <div class="room-info">
+                <h3 class="room-number">{{ room.room_number }}</h3>
+                <p class="room-status-text">{{ room.status|upper }}</p>
+                {% if room.current_power > 0 %}
+                <p class="room-power">{{ "%.1f"|format(room.current_power) }} W</p>
+                {% endif %}
+                
+                <!-- Room Action Links -->
+                <div class="room-links">
+                    <a href="{{ url_for('room_dashboard', room_id=room.room_id) }}" class="room-link dashboard-link">
+                        📊 Dashboard
+                    </a>
+                    <a href="{{ url_for('room_history', room_id=room.room_id) }}" class="room-link history-link">
+                        📅 History
+                    </a>
+                </div>
+            </div>
+            <div class="room-floor">Floor {{ room.floor }}</div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+        <div class="legend-item">
+            <div class="legend-color online"></div>
+            <span>Online (Power > 0)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color standby"></div>
+            <span>Standby (Connected but no power)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color offline"></div>
+            <span>Offline (No connection)</span>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<style>
+/* Room Links Styling */
+.room-links {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.room-link {
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.dashboard-link {
+    background: rgba(59, 130, 246, 0.1);
+    color: #1d4ed8;
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+.history-link {
+    background: rgba(16, 185, 129, 0.1);
+    color: #047857;
+    border-color: rgba(16, 185, 129, 0.3);
+}
+
+.room-link:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dashboard-link:hover {
+    background: rgba(59, 130, 246, 0.2);
+    color: #1e40af;
+}
+
+.history-link:hover {
+    background: rgba(16, 185, 129, 0.2);
+    color: #065f46;
+}
+
+/* Update room card to handle links properly */
+.room-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    color: inherit;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.room-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-color: var(--accent-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .room-links {
+        flex-direction: column;
+        gap: 6px;
+    }
+    
+    .room-link {
+        text-align: center;
+        padding: 8px 12px;
+    }
+}
+</style>
+{% endblock %}

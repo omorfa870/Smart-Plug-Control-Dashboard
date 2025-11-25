@@ -1,34 +1,75 @@
 {% extends "base.html" %}
 {% set active_page = 'dashboard' %}
-{% block title %}Dashboard — Power Usage Controller{% endblock %}
+{% block title %}{% if room_number %}Room {{ room_number }} — {% endif %}Dashboard — Power Usage Controller{% endblock %}
 
 {% block content %}
 <div class="dashboard">
+    <!-- Room Header -->
+    {% if room_number %}
+    <div class="page-header-card">
+        <div class="page-header-main">
+            <div class="page-header-icon">🏠</div>
+            <div>
+                <h1 class="page-header-title">Room {{ room_number }} - Floor {{ floor }}</h1>
+                <p class="page-header-subtitle">
+                    Real-time energy monitoring for this room. 
+                    <span id="statusDescription">
+                        {% if room_status == 'online' %}Device is currently online and consuming power.
+                        {% elif room_status == 'standby' %}Device is connected but in standby mode.
+                        {% else %}Device is currently offline or not connected.{% endif %}
+                    </span>
+                </p>
+            </div>
+        </div>
+        <div class="page-header-actions">
+            <a href="{{ url_for('room_history', room_id=room_id) }}" class="btn-on" style="text-decoration: none; padding: 10px 20px;">
+                📅 View History
+            </a>
+        </div>
+    </div>
+    {% endif %}
 
     <!-- TOP SECTION: DEVICE STATUS + METRICS -->
     <div class="dashboard-top">
-
         <!-- DEVICE STATUS CARD -->
         <div class="device-card">
             <div class="device-card-header">
-                <div id="statusDot" class="status-dot dot-offline"></div>
+                <div id="statusDot" class="status-dot 
+                    {% if room_status == 'online' %}dot-online
+                    {% elif room_status == 'standby' %}dot-standby
+                    {% else %}dot-offline{% endif %}">
+                </div>
 
                 <div class="device-status-main">
                     <div class="stat-title">Device Status</div>
-                    <div id="deviceStatus" class="stat-value status-offline">OFFLINE</div>
+                    <div id="deviceStatus" class="stat-value 
+                        {% if room_status == 'online' %}status-online
+                        {% elif room_status == 'standby' %}status-standby
+                        {% else %}status-offline{% endif %}">
+                        {% if room_status == 'online' %}ONLINE
+                        {% elif room_status == 'standby' %}STANDBY
+                        {% else %}OFFLINE{% endif %}
+                    </div>
                 </div>
 
-                <span id="statusChip" class="status-chip chip-offline">
-                    Disconnected
+                <span id="statusChip" class="status-chip 
+                    {% if room_status == 'online' %}chip-online
+                    {% elif room_status == 'standby' %}chip-standby
+                    {% else %}chip-offline{% endif %}">
+                    {% if room_status == 'online' %}Running
+                    {% elif room_status == 'standby' %}Standby
+                    {% else %}Disconnected{% endif %}
                 </span>
             </div>
 
             <p id="statusMessage" class="status-message">
-                Checking connection...
+                {% if room_status == 'online' %}Device is running and consuming power
+                {% elif room_status == 'standby' %}Device is connected but not consuming power
+                {% else %}Device not connected or powered off{% endif %}
             </p>
 
             <div class="device-meta">
-                <span id="lastUpdated">Last updated: —</span>
+                <span id="lastUpdated">Last updated: Initializing...</span>
             </div>
         </div>
 
@@ -39,7 +80,9 @@
                     <span class="metric-icon metric-icon-power">⚡</span>
                     <span class="metric-label">Power</span>
                 </div>
-                <div class="metric-value" id="powerValue">0.00</div>
+                <div class="metric-value" id="powerValue">
+                    {{ "%.2f"|format(current_power) if current_power and current_power > 0 else "0.00" }}
+                </div>
                 <div class="metric-unit">Watts</div>
                 <div class="metric-bar metric-bar-power"></div>
             </div>
@@ -49,7 +92,9 @@
                     <span class="metric-icon metric-icon-voltage">🔌</span>
                     <span class="metric-label">Voltage</span>
                 </div>
-                <div class="metric-value" id="voltageValue">0.0</div>
+                <div class="metric-value" id="voltageValue">
+                    {{ "%.1f"|format(current_voltage) if current_voltage and current_voltage > 0 else "0.0" }}
+                </div>
                 <div class="metric-unit">Volts</div>
                 <div class="metric-bar metric-bar-voltage"></div>
             </div>
@@ -59,7 +104,9 @@
                     <span class="metric-icon metric-icon-current">🌊</span>
                     <span class="metric-label">Current</span>
                 </div>
-                <div class="metric-value" id="currentValue">0.000</div>
+                <div class="metric-value" id="currentValue">
+                    {{ "%.3f"|format(current_current) if current_current and current_current > 0 else "0.000" }}
+                </div>
                 <div class="metric-unit">Amps</div>
                 <div class="metric-bar metric-bar-current"></div>
             </div>
@@ -67,15 +114,24 @@
     </div>
 
     <!-- CONTROL PANEL -->
-    <div class="control-panel">
+    <div class="control-panel" id="controlPanel">
         <div class="control-text">
             <h3>Device Controls</h3>
-            <p>Instantly switch the plug on or off. Status updates in real time.</p>
+            <p id="controlDescription">
+                {% if room_status == 'online' %}Instantly switch the plug on or off. Status updates in real time.
+                {% elif room_status == 'standby' %}Device is ready. You can turn it on when needed.
+                {% else %}Device is offline. Controls will be available when device comes online.{% endif %}
+            </p>
         </div>
 
         <div class="control-buttons">
+            {% if room_status == 'online' or room_status == 'standby' %}
             <button id="btnTurnOn" class="btn-on">Turn ON</button>
             <button id="btnTurnOff" class="btn-off">Turn OFF</button>
+            {% else %}
+            <button class="btn-on" disabled>Turn ON</button>
+            <button class="btn-off" disabled>Turn OFF</button>
+            {% endif %}
         </div>
     </div>
 
@@ -83,308 +139,538 @@
     <div class="charts-section">
         <div class="charts-section-header">
             <h2>Energy Usage</h2>
-            <p>Live trends for power, voltage and current over time.</p>
+            <p id="chartsDescription">
+                {% if room_status == 'online' %}Live trends for power, voltage and current over time.
+                {% elif room_status == 'standby' %}Device is in standby mode - no active energy consumption.
+                {% else %}Device is offline - no data available.{% endif %}
+            </p>
         </div>
 
+        {% if room_status == 'online' %}
         <div class="charts-grid">
             <div class="chart-card">
                 <div class="chart-card-header">
                     <div class="chart-title">
                         <span class="chart-icon chart-icon-power">⚡</span>
-                        <span>Power</span>
+                        <span>Power Consumption</span>
                     </div>
                     <span class="chart-unit">Watts</span>
                 </div>
-                <canvas id="powerChart"></canvas>
+                <div class="chart-container">
+                    <canvas id="powerChart"></canvas>
+                </div>
             </div>
 
             <div class="chart-card">
                 <div class="chart-card-header">
                     <div class="chart-title">
                         <span class="chart-icon chart-icon-voltage">🔌</span>
-                        <span>Voltage</span>
+                        <span>Voltage Level</span>
                     </div>
                     <span class="chart-unit">Volts</span>
                 </div>
-                <canvas id="voltageChart"></canvas>
+                <div class="chart-container">
+                    <canvas id="voltageChart"></canvas>
+                </div>
             </div>
 
             <div class="chart-card">
                 <div class="chart-card-header">
                     <div class="chart-title">
                         <span class="chart-icon chart-icon-current">🌊</span>
-                        <span>Current</span>
+                        <span>Current Flow</span>
                     </div>
                     <span class="chart-unit">Amps</span>
                 </div>
-                <canvas id="currentChart"></canvas>
+                <div class="chart-container">
+                    <canvas id="currentChart"></canvas>
+                </div>
             </div>
         </div>
+        {% else %}
+        <div class="no-data-message">
+            <div class="no-data-icon">
+                {% if room_status == 'standby' %}⏸️{% else %}🔌{% endif %}
+            </div>
+            <h3>
+                {% if room_status == 'standby' %}Standby Mode
+                {% else %}Device Offline{% endif %}
+            </h3>
+            <p id="noDataMessage">
+                {% if room_status == 'standby' %}
+                Device is connected but not actively consuming power. Charts will appear when the device starts operating.
+                {% else %}
+                Device is currently offline or not connected. Energy usage charts will be available when the device comes online.
+                {% endif %}
+            </p>
+        </div>
+        {% endif %}
     </div>
 </div>
 {% endblock %}
 
 {% block scripts %}
 <script>
-/* ========================
-   Shared chart options
-   ======================== */
-const baseChartOptions = {
-    responsive: true,
-    maintainAspectRatio: false,  // height controlled by CSS
-    interaction: {
-        mode: 'index',
-        intersect: false
+// Configuration
+const CONFIG = {
+    updateInterval: 5000, // 5 seconds
+    maxDataPoints: 50,
+    roomId: '{{ room_id }}',
+    roomStatus: '{{ room_status }}'
+};
+
+// State management
+let appState = {
+    isOnline: '{{ room_status }}' === 'online',
+    isStandby: '{{ room_status }}' === 'standby',
+    isOffline: '{{ room_status }}' === 'offline',
+    charts: {},
+    updateInterval: null
+};
+
+// Utility functions
+const utils = {
+    formatTime: () => new Date().toLocaleTimeString(),
+    
+    safeParseFloat: (value, defaultValue = 0) => {
+        const parsed = parseFloat(value);
+        return isNaN(parsed) ? defaultValue : parsed;
     },
-    plugins: {
-        legend: {
-            display: false
-        },
-        tooltip: {
-            backgroundColor: 'rgba(15, 23, 42, 0.95)',
-            titleColor: '#e5e7eb',
-            bodyColor: '#f9fafb',
-            borderColor: 'rgba(148, 163, 184, 0.4)',
-            borderWidth: 1,
-            padding: 8,
-            cornerRadius: 8,
-            displayColors: false
+    
+    updateElement: (id, content, className = null) => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.textContent = content;
+            if (className) element.className = className;
         }
     },
-    scales: {
-        x: {
-            ticks: {
-                color: '#6b7280',
-                maxRotation: 45,
-                minRotation: 45,
-                autoSkip: true,
-                maxTicksLimit: 10,
-                font: { size: 11 }
-            },
-            grid: {
-                display: false
-            },
-            border: {
-                color: '#e5e7eb'
-            }
-        },
-        y: {
-            beginAtZero: true,
-            ticks: {
-                color: '#6b7280',
-                font: { size: 11 }
-            },
-            grid: {
-                color: 'rgba(209, 213, 219, 0.6)',
-                drawBorder: false
-            },
-            border: {
-                color: '#e5e7eb'
-            }
+    
+    showError: (message) => {
+        console.error('Dashboard Error:', message);
+        // You could add a toast notification here
+    }
+};
+
+// Chart management
+const chartManager = {
+    instances: {},
+    
+    initCharts: function() {
+        if (!appState.isOnline) return;
+        
+        try {
+            const chartConfig = {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: { mode: 'index', intersect: false },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                        titleColor: '#e5e7eb',
+                        bodyColor: '#f9fafb',
+                        borderColor: 'rgba(148, 163, 184, 0.4)',
+                        borderWidth: 1,
+                        padding: 8,
+                        cornerRadius: 8,
+                        displayColors: false
+                    }
+                },
+                scales: {
+                    x: {
+                        ticks: {
+                            color: '#6b7280',
+                            maxRotation: 45,
+                            minRotation: 45,
+                            autoSkip: true,
+                            maxTicksLimit: 10,
+                            font: { size: 11 }
+                        },
+                        grid: { display: false },
+                        border: { color: '#e5e7eb' }
+                    },
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            color: '#6b7280',
+                            font: { size: 11 }
+                        },
+                        grid: {
+                            color: 'rgba(209, 213, 219, 0.6)',
+                            drawBorder: false
+                        },
+                        border: { color: '#e5e7eb' }
+                    }
+                },
+                layout: {
+                    padding: { top: 6, right: 10, bottom: 4, left: 0 }
+                }
+            };
+
+            this.instances.power = this.createChart('powerChart', 'rgba(75, 192, 192, 1)', 'rgba(75, 192, 192, 0.18)', chartConfig);
+            this.instances.voltage = this.createChart('voltageChart', 'rgba(54, 162, 235, 1)', 'rgba(54, 162, 235, 0.18)', chartConfig);
+            this.instances.current = this.createChart('currentChart', 'rgba(255, 99, 132, 1)', 'rgba(255, 99, 132, 0.18)', chartConfig);
+            
+            console.log('Charts initialized successfully');
+        } catch (error) {
+            utils.showError('Failed to initialize charts: ' + error.message);
         }
     },
-    layout: {
-        padding: {
-            top: 6,
-            right: 10,
-            bottom: 4,
-            left: 0
+    
+    createChart: function(canvasId, borderColor, backgroundColor, config) {
+        const ctx = document.getElementById(canvasId)?.getContext('2d');
+        if (!ctx) {
+            throw new Error(`Canvas element ${canvasId} not found`);
+        }
+        
+        return new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: [],
+                datasets: [{
+                    data: [],
+                    borderColor: borderColor,
+                    backgroundColor: backgroundColor,
+                    borderWidth: 2,
+                    tension: 0.35,
+                    pointRadius: 3,
+                    pointHoverRadius: 5,
+                    pointHitRadius: 8,
+                    fill: true
+                }]
+            },
+            options: config
+        });
+    },
+    
+    updateCharts: function(power, voltage, current, timestamp) {
+        if (!appState.isOnline) return;
+        
+        Object.values(this.instances).forEach(chart => {
+            if (chart && chart.data) {
+                // Add new data point
+                chart.data.labels.push(timestamp);
+                
+                // Remove old data points
+                if (chart.data.labels.length > CONFIG.maxDataPoints) {
+                    chart.data.labels.shift();
+                    chart.data.datasets[0].data.shift();
+                }
+            }
+        });
+        
+        // Update specific chart data
+        if (this.instances.power) this.instances.power.data.datasets[0].data.push(power);
+        if (this.instances.voltage) this.instances.voltage.data.datasets[0].data.push(voltage);
+        if (this.instances.current) this.instances.current.data.datasets[0].data.push(current);
+        
+        // Update all charts
+        this.updateAllCharts();
+    },
+    
+    updateAllCharts: function() {
+        Object.values(this.instances).forEach(chart => {
+            try {
+                chart?.update('none');
+            } catch (error) {
+                console.warn('Chart update error:', error);
+            }
+        });
+    },
+    
+    destroyCharts: function() {
+        Object.values(this.instances).forEach(chart => {
+            try {
+                chart?.destroy();
+            } catch (error) {
+                console.warn('Chart destruction error:', error);
+            }
+        });
+        this.instances = {};
+    }
+};
+
+// API service
+const apiService = {
+    async fetchRoomStatus() {
+        try {
+            const response = await fetch(`/api/room/${CONFIG.roomId}/status`);
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            return await response.json();
+        } catch (error) {
+            throw new Error(`Failed to fetch room status: ${error.message}`);
+        }
+    },
+    
+    async controlDevice(action) {
+        try {
+            // For now, simulate device control
+            // In production, this would call your actual device control API
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            return { success: true, message: `${action} command sent` };
+        } catch (error) {
+            throw new Error(`Device control failed: ${error.message}`);
         }
     }
 };
 
-function createLineChart(ctx, lineColor, fillColor) {
-    return new Chart(ctx, {
-        type: 'line',
-        data: {
-            labels: [],
-            datasets: [{
-                data: [],
-                borderColor: lineColor,
-                backgroundColor: fillColor,
-                borderWidth: 2,
-                tension: 0.35,
-                pointRadius: 3,
-                pointHoverRadius: 5,
-                pointHitRadius: 8,
-                fill: true
-            }]
-        },
-        options: baseChartOptions
-    });
-}
-
-/* ========================
-   Chart instances
-   ======================== */
-const powerChart   = createLineChart(
-    document.getElementById('powerChart').getContext('2d'),
-    'rgba(75, 192, 192, 1)',
-    'rgba(75, 192, 192, 0.18)'
-);
-
-const voltageChart = createLineChart(
-    document.getElementById('voltageChart').getContext('2d'),
-    'rgba(54, 162, 235, 1)',
-    'rgba(54, 162, 235, 0.18)'
-);
-
-const currentChart = createLineChart(
-    document.getElementById('currentChart').getContext('2d'),
-    'rgba(255, 99, 132, 1)',
-    'rgba(255, 99, 132, 0.18)'
-);
-
-/* ========================
-   Live data + UI updates
-   ======================== */
-async function updateData() {
-    const res = await fetch('/api/status');
-    const data = await res.json();
-    const now = new Date().toLocaleTimeString();
-
-    const statusCard   = document.getElementById('deviceStatus');
-    const statusMsg    = document.getElementById('statusMessage');
-    const statusChip   = document.getElementById('statusChip');
-    const statusDot    = document.getElementById('statusDot');
-    const lastUpdated  = document.getElementById('lastUpdated');
-
-    const powerValue   = document.getElementById('powerValue');
-    const voltageValue = document.getElementById('voltageValue');
-    const currentValue = document.getElementById('currentValue');
-
-    if (data.connected) {
-        if (data.power > 0) {
-            statusCard.textContent = "ONLINE";
-            statusCard.className = "stat-value status-online";
-            statusMsg.textContent = "Device is running";
-            statusMsg.style.color = "#4CAF50";
-            statusChip.textContent = "Running";
-            statusChip.className = "status-chip chip-online";
-            statusDot.className = "status-dot dot-online";
-        } else {
-            statusCard.textContent = "STANDBY";
-            statusCard.className = "stat-value status-standby";
-            statusMsg.textContent = "Device is ready";
-            statusMsg.style.color = "#FFC107";
-            statusChip.textContent = "Standby";
-            statusChip.className = "status-chip chip-standby";
-            statusDot.className = "status-dot dot-standby";
+// UI Manager
+const uiManager = {
+    setStatus: function(status, power = 0) {
+        const statusConfig = {
+            online: {
+                statusText: 'ONLINE',
+                statusClass: 'status-online',
+                message: 'Device is running and consuming power',
+                messageColor: '#4CAF50',
+                chipText: 'Running',
+                chipClass: 'chip-online',
+                dotClass: 'dot-online'
+            },
+            standby: {
+                statusText: 'STANDBY', 
+                statusClass: 'status-standby',
+                message: 'Device is connected but not consuming power',
+                messageColor: '#FFC107',
+                chipText: 'Standby',
+                chipClass: 'chip-standby',
+                dotClass: 'dot-standby'
+            },
+            offline: {
+                statusText: 'OFFLINE',
+                statusClass: 'status-offline',
+                message: 'Device not connected or powered off',
+                messageColor: '#F44336',
+                chipText: 'Disconnected',
+                chipClass: 'chip-offline',
+                dotClass: 'dot-offline'
+            },
+            processing: {
+                statusText: 'PROCESSING',
+                statusClass: 'status-processing',
+                message: 'Processing command...',
+                messageColor: '#2196F3',
+                chipText: 'Processing',
+                chipClass: 'chip-processing',
+                dotClass: 'dot-processing'
+            },
+            error: {
+                statusText: 'ERROR',
+                statusClass: 'status-error',
+                message: 'Operation failed',
+                messageColor: '#F44336',
+                chipText: 'Error',
+                chipClass: 'chip-error',
+                dotClass: 'dot-offline'
+            }
+        };
+        
+        const config = statusConfig[status] || statusConfig.offline;
+        
+        utils.updateElement('deviceStatus', config.statusText, `stat-value ${config.statusClass}`);
+        utils.updateElement('statusMessage', config.message);
+        utils.updateElement('statusChip', config.chipText, `status-chip ${config.chipClass}`);
+        
+        const statusDot = document.getElementById('statusDot');
+        const statusMessage = document.getElementById('statusMessage');
+        if (statusDot) statusDot.className = `status-dot ${config.dotClass}`;
+        if (statusMessage) statusMessage.style.color = config.messageColor;
+        
+        // Update metrics
+        if (power !== undefined) {
+            utils.updateElement('powerValue', power.toFixed(2));
         }
-
-        powerValue.textContent   = data.power.toFixed(2);
-        voltageValue.textContent = data.voltage.toFixed(1);
-        currentValue.textContent = data.current.toFixed(3);
-
-        if (lastUpdated) {
-            lastUpdated.textContent = "Last updated: " + now;
-        }
-
-        // Update chart data
-        powerChart.data.labels.push(now);
-        powerChart.data.datasets[0].data.push(data.power);
-
-        voltageChart.data.labels.push(now);
-        voltageChart.data.datasets[0].data.push(data.voltage);
-
-        currentChart.data.labels.push(now);
-        currentChart.data.datasets[0].data.push(data.current);
-
-        // Limit data points
-        if (powerChart.data.labels.length > 50) {
-            powerChart.data.labels.shift();
-            powerChart.data.datasets[0].data.shift();
-
-            voltageChart.data.labels.shift();
-            voltageChart.data.datasets[0].data.shift();
-
-            currentChart.data.labels.shift();
-            currentChart.data.datasets[0].data.shift();
-        }
-
-        powerChart.update();
-        voltageChart.update();
-        currentChart.update();
-    } else {
-        statusCard.textContent = "OFFLINE";
-        statusCard.className   = "stat-value status-offline";
-        statusMsg.textContent  = "Device not connected";
-        statusMsg.style.color  = "#F44336";
-
-        statusChip.textContent = "Disconnected";
-        statusChip.className   = "status-chip chip-offline";
-        statusDot.className    = "status-dot dot-offline";
-
-        powerValue.textContent   = "0.00";
-        voltageValue.textContent = "0.0";
-        currentValue.textContent = "0.000";
-
-        if (lastUpdated) {
-            lastUpdated.textContent = "Last updated: —";
-        }
+    },
+    
+    updateMetrics: function(power, voltage, current) {
+        utils.updateElement('powerValue', utils.safeParseFloat(power, 0).toFixed(2));
+        utils.updateElement('voltageValue', utils.safeParseFloat(voltage, 0).toFixed(1));
+        utils.updateElement('currentValue', utils.safeParseFloat(current, 0).toFixed(3));
+    },
+    
+    updateTimestamp: function() {
+        utils.updateElement('lastUpdated', `Last updated: ${utils.formatTime()}`);
+    },
+    
+    showProcessing: function() {
+        this.setStatus('processing');
+    },
+    
+    showError: function() {
+        this.setStatus('error');
     }
-}
+};
 
-/* ========================
-   Control buttons
-   ======================== */
-document.getElementById('btnTurnOn').addEventListener('click', async () => {
-    const statusCard = document.getElementById('deviceStatus');
-    const statusMsg  = document.getElementById('statusMessage');
-    const statusChip = document.getElementById('statusChip');
-    const statusDot  = document.getElementById('statusDot');
-
-    statusCard.textContent = "CONNECTING";
-    statusCard.className   = "stat-value status-processing";
-    statusMsg.textContent  = "Turning device ON...";
-    statusMsg.style.color  = "#2196F3";
-    statusChip.textContent = "Processing";
-    statusChip.className   = "status-chip chip-processing";
-    statusDot.className    = "status-dot dot-processing";
-
-    try {
-        await fetch('/api/turn_on', { method: 'POST' });
-        updateData();
-    } catch (error) {
-        statusCard.textContent = "ERROR";
-        statusCard.className   = "stat-value status-error";
-        statusMsg.textContent  = "Failed to turn ON";
-        statusMsg.style.color  = "#F44336";
-        statusChip.textContent = "Error";
-        statusChip.className   = "status-chip chip-error";
-        statusDot.className    = "status-dot dot-offline";
+// Main application
+const dashboardApp = {
+    async init() {
+        try {
+            console.log('Initializing dashboard for room:', CONFIG.roomId);
+            
+            // Initialize charts if device is online
+            if (appState.isOnline) {
+                chartManager.initCharts();
+            }
+            
+            // Set up event listeners
+            this.setupEventListeners();
+            
+            // Start live updates for online/standby devices
+            if (appState.isOnline || appState.isStandby) {
+                this.startLiveUpdates();
+            }
+            
+            // Initial data fetch
+            await this.fetchData();
+            
+        } catch (error) {
+            utils.showError('Dashboard initialization failed: ' + error.message);
+        }
+    },
+    
+    setupEventListeners() {
+        // Control buttons - only for online/standby devices
+        if (appState.isOnline || appState.isStandby) {
+            const btnOn = document.getElementById('btnTurnOn');
+            const btnOff = document.getElementById('btnTurnOff');
+            
+            if (btnOn) {
+                btnOn.addEventListener('click', () => this.handleDeviceControl('on'));
+            }
+            if (btnOff) {
+                btnOff.addEventListener('click', () => this.handleDeviceControl('off'));
+            }
+        }
+    },
+    
+    async fetchData() {
+        try {
+            const data = await apiService.fetchRoomStatus();
+            this.processData(data);
+        } catch (error) {
+            utils.showError('Data fetch failed: ' + error.message);
+            // Set offline status on error
+            this.processData({ status: 'offline', current_power: 0, current_voltage: 0, current_current: 0 });
+        }
+    },
+    
+    processData(data) {
+        const status = data.status || 'offline';
+        const power = utils.safeParseFloat(data.current_power || data.power);
+        const voltage = utils.safeParseFloat(data.current_voltage || data.voltage);
+        const current = utils.safeParseFloat(data.current_current || data.current);
+        
+        // Update UI
+        uiManager.setStatus(status, power);
+        uiManager.updateMetrics(power, voltage, current);
+        uiManager.updateTimestamp();
+        
+        // Update charts if online and has power
+        if (status === 'online' && power > 0) {
+            chartManager.updateCharts(power, voltage, current, utils.formatTime());
+        }
+        
+        // Update app state
+        appState.isOnline = status === 'online';
+        appState.isStandby = status === 'standby';
+        appState.isOffline = status === 'offline';
+    },
+    
+    async handleDeviceControl(action) {
+        try {
+            uiManager.showProcessing();
+            await apiService.controlDevice(action);
+            // Refresh data after control action
+            await this.fetchData();
+        } catch (error) {
+            utils.showError('Device control error: ' + error.message);
+            uiManager.showError();
+            // Revert to current status after error
+            setTimeout(() => this.fetchData(), 2000);
+        }
+    },
+    
+    startLiveUpdates() {
+        if (appState.updateInterval) {
+            clearInterval(appState.updateInterval);
+        }
+        
+        appState.updateInterval = setInterval(async () => {
+            await this.fetchData();
+        }, CONFIG.updateInterval);
+    },
+    
+    destroy() {
+        if (appState.updateInterval) {
+            clearInterval(appState.updateInterval);
+            appState.updateInterval = null;
+        }
+        chartManager.destroyCharts();
     }
+};
+
+// Initialize dashboard when DOM is loaded
+document.addEventListener('DOMContentLoaded', () => {
+    dashboardApp.init();
 });
 
-document.getElementById('btnTurnOff').addEventListener('click', async () => {
-    const statusCard = document.getElementById('deviceStatus');
-    const statusMsg  = document.getElementById('statusMessage');
-    const statusChip = document.getElementById('statusChip');
-    const statusDot  = document.getElementById('statusDot');
-
-    statusCard.textContent = "CONNECTING";
-    statusCard.className   = "stat-value status-processing";
-    statusMsg.textContent  = "Turning device OFF...";
-    statusMsg.style.color  = "#2196F3";
-    statusChip.textContent = "Processing";
-    statusChip.className   = "status-chip chip-processing";
-    statusDot.className    = "status-dot dot-processing";
-
-    try {
-        await fetch('/api/turn_off', { method: 'POST' });
-        updateData();
-    } catch (error) {
-        statusCard.textContent = "ERROR";
-        statusCard.className   = "stat-value status-error";
-        statusMsg.textContent  = "Failed to turn OFF";
-        statusMsg.style.color  = "#F44336";
-        statusChip.textContent = "Error";
-        statusChip.className   = "status-chip chip-error";
-        statusDot.className    = "status-dot dot-offline";
-    }
+// Cleanup when page is unloaded
+window.addEventListener('beforeunload', () => {
+    dashboardApp.destroy();
 });
-
-setInterval(updateData, 5000);
-updateData();
 </script>
+
+<style>
+.chart-container {
+    position: relative;
+    height: 230px;
+    width: 100%;
+}
+
+.no-data-message {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 22px rgba(15, 23, 42, 0.08);
+    margin-top: 20px;
+}
+
+.no-data-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.no-data-message h3 {
+    margin: 0 0 10px 0;
+    color: #6b7280;
+    font-size: 1.5rem;
+}
+
+.no-data-message p {
+    margin: 0;
+    color: #9ca3af;
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Loading states */
+.status-processing {
+    color: #2196F3 !important;
+}
+
+.chip-processing {
+    background: rgba(59, 130, 246, 0.1) !important;
+    color: #1d4ed8 !important;
+    border-color: rgba(59, 130, 246, 0.35) !important;
+}
+
+.dot-processing {
+    background: #2196F3 !important;
+    box-shadow: 0 0 0 6px rgba(33, 150, 243, 0.25) !important;
+}
+</style>
 {% endblock %}
